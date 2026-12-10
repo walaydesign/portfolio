@@ -689,6 +689,10 @@ button {
   z-index: -1;
 }
 
+.title--service {
+  margin-bottom: 40px;
+}
+
 .title--service::after {
   width: 110px;
   height: 88px;
@@ -696,7 +700,7 @@ button {
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
-  left: -15%;
+  left: -5%;
   top: -25%;
 }
 
@@ -1032,26 +1036,19 @@ button {
   background: url(../img/hero-drip.svg) top center/1440px 228px no-repeat;
 }
 
-.service__item--graphic .service__pic {
-  width: 259px;
-  height: 210px;
-}
-
 .service__item--graphic .service__pic > svg {
-  width: 259px;
-  height: 210px;
+  width: 254px;
+  height: 156px;
 }
 
 .service__item--ui .service__pic {
-  width: 230px;
-  height: 189px;
   margin-top: 15px;
   margin-bottom: 15px;
 }
 
 .service__item--ui .service__pic > svg {
-  width: 230px;
-  height: 189px;
+  width: 254px;
+  height: 140px;
 }
 
 .service__item--ui .service__pic-icon {
@@ -1060,15 +1057,13 @@ button {
 }
 
 .service__item--web .service__pic {
-  width: 228px;
-  height: 172px;
-  margin-top: 25px;
+  margin-top: 20px;
   margin-bottom: 25px;
 }
 
 .service__item--web .service__pic > svg {
-  width: 228px;
-  height: 172px;
+  width: 254px;
+  height: 140px;
 }
 
 .service__item--web .service__pic-icon {
@@ -1077,15 +1072,13 @@ button {
 }
 
 .service__item--wordpress .service__pic {
-  width: 235px;
-  height: 166px;
   margin-top: 25px;
   margin-bottom: 25px;
 }
 
 .service__item--wordpress .service__pic > svg {
-  width: 235px;
-  height: 166px;
+  width: 254px;
+  height: 140px;
 }
 
 .service__item--wordpress .service__pic-icon {
@@ -1136,8 +1129,8 @@ button {
 }
 
 .service__pic-icon svg {
-  width: 55px;
-  height: 55px;
+  width: 52px;
+  height: 52px;
   margin: 0 auto 10px;
   display: block;
 }
@@ -1237,15 +1230,15 @@ button {
   }
 }
 
-@media screen and (max-width: 1199px) {
-  .service__item {
-    margin-bottom: 40px;
-  }
-}
-
 @media screen and (max-width: 991px) {
   .service__pic h2 {
     font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .service__pic {
+    margin-bottom: 0;
   }
 }
 
@@ -2010,6 +2003,466 @@ button {
 @media screen and (max-width: 400px) {
   .works > .container {
     padding: 0 20px;
+  }
+}
+
+.service-works {
+  padding-top: 280px;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+.service-works__header {
+  position: relative;
+  z-index: 1;
+  margin: 0 auto 60px;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: 812px;
+  width: 100%;
+}
+
+.service-works__title {
+  font-family: "Prompt", sans-serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: #343434;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.service-works__desc {
+  color: #5a5a5a;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.service-works__nav {
+  border: none;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+  gap: 0;
+}
+
+.service-works__tab-btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  border: none !important;
+  background: none !important;
+  padding: 10px 20px;
+  cursor: pointer;
+  outline: none !important;
+  -webkit-box-shadow: none !important;
+          box-shadow: none !important;
+}
+
+.service-works__tab-btn .service__item--ui .service__pic-icon,
+.service-works__tab-btn .service__item--web .service__pic-icon,
+.service-works__tab-btn .service__item--wordpress .service__pic-icon {
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+}
+
+.service-works__tab-btn .service__pic-icon svg {
+  margin-bottom: 0;
+}
+
+.service-works__tab-btn .service__pic > svg path.back {
+  fill: #ffeac2;
+}
+
+.service-works__tab-btn .service__pic > svg path.front {
+  fill: #ffad0d;
+}
+
+.service-works__tab-btn .service__pic-icon path.icon-deep {
+  fill: #ffeac2;
+}
+
+.service-works__tab-btn.active .service-works__tab-label {
+  color: #343434;
+  font-weight: 700;
+}
+
+.service-works__tab-btn:hover .service__pic > svg path.front, .service-works__tab-btn.active .service__pic > svg path.front {
+  fill: #c5eff1;
+  -webkit-transform: rotate(-15deg);
+          transform: rotate(-15deg);
+}
+
+.service-works__tab-btn:hover .service__pic > svg path.back, .service-works__tab-btn.active .service__pic > svg path.back {
+  fill: #48b4b9;
+  -webkit-transform: rotate(15deg);
+          transform: rotate(15deg);
+}
+
+.service-works__tab-btn:hover .service__pic-icon path.icon-deep, .service-works__tab-btn.active .service__pic-icon path.icon-deep {
+  fill: #1e969c;
+}
+
+.service-works__tab-btn:hover .service__pic-icon path.icon-light, .service-works__tab-btn.active .service__pic-icon path.icon-light {
+  fill: #48b4b9;
+}
+
+.service-works__tab-label {
+  font-size: 20px;
+  font-weight: 700;
+  color: #5a5a5a;
+  text-align: center;
+  line-height: 1.4;
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+  font-family: "Signika", sans-serif;
+}
+
+.service-works__tab-content {
+  position: relative;
+  z-index: 1;
+}
+
+.service-works__pane .row > div:first-child {
+  z-index: 1;
+}
+
+.service-works__mockup-wrap {
+  position: relative;
+  border-radius: 60px;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.service-works__mockup-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.service-works__info {
+  padding: 80px;
+  border-radius: 60px;
+  position: relative;
+  z-index: 0;
+}
+
+.service-works__info::after {
+  position: absolute;
+  content: "";
+  width: calc(100% + 40px);
+  height: 100%;
+  border-radius: 60px;
+  background-image: url(../img/work-bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  top: 0;
+  left: -40px;
+}
+
+.service-works__work-name {
+  font-size: 36px;
+  font-weight: 700;
+  color: #343434;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.service-works__work-desc {
+  color: #5a5a5a;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.service-works__highlight {
+  color: #343434;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 28px;
+  line-height: 1.6;
+  border-left: 3px solid #ffad0d;
+  padding-left: 12px;
+}
+
+.service-works__highlight-mark {
+  color: #ffad0d;
+  font-weight: 700;
+}
+
+.service-works__btns {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 64px;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+
+.service-works__btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  font-size: 28px;
+  font-weight: 700;
+  text-decoration: none;
+  font-family: "Signika", sans-serif;
+  width: 100%;
+}
+
+.service-works__btn .curve {
+  width: 26px;
+  height: 26px;
+}
+
+.service-works__btn span {
+  padding: 0 24px 16px;
+  display: block;
+  border-bottom: 2px solid #1e969c;
+  width: calc(100% - 26px - 78px + 14px);
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+  line-height: 1.3;
+}
+
+.service-works__btn .arrow {
+  width: 78px;
+  height: 52px;
+  margin-left: -14px;
+}
+
+.service-works__btn:hover span {
+  color: #1e969c;
+}
+
+@media screen and (max-width: 1199px) {
+  .service-works .container {
+    max-width: inherit;
+  }
+  .service-works__title {
+    font-size: 36px;
+  }
+  .service-works__nav .service__item--graphic .service__pic {
+    width: 180px;
+    height: 147px;
+  }
+  .service-works__nav .service__item--graphic .service__pic > svg {
+    width: 180px;
+    height: 147px;
+  }
+  .service-works__nav .service__item--ui .service__pic {
+    width: 163px;
+    height: 120px;
+  }
+  .service-works__nav .service__item--ui .service__pic > svg {
+    width: 163px;
+    height: 120px;
+  }
+  .service-works__nav .service__item--web .service__pic {
+    width: 159px;
+    height: 120px;
+  }
+  .service-works__nav .service__item--web .service__pic > svg {
+    width: 159px;
+    height: 120px;
+  }
+  .service-works__nav .service__item--wordpress .service__pic {
+    width: 164px;
+    height: 116px;
+  }
+  .service-works__nav .service__item--wordpress .service__pic > svg {
+    width: 164px;
+    height: 116px;
+  }
+  .service-works__info {
+    padding: 52px 40px;
+  }
+  .service-works__btn span {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .service-works {
+    padding-top: 180px;
+    padding-bottom: 60px;
+  }
+  .service-works__info::after {
+    display: none;
+  }
+  .service-works__tab-btn {
+    padding: 8px 12px;
+  }
+  .service-works__tab-label {
+    font-size: 12px;
+  }
+  .service-works__nav .service__item--graphic .service__pic {
+    width: 140px;
+    height: 114px;
+  }
+  .service-works__nav .service__item--graphic .service__pic > svg {
+    width: 140px;
+    height: 114px;
+  }
+  .service-works__nav .service__item--ui .service__pic {
+    width: 127px;
+    height: 94px;
+  }
+  .service-works__nav .service__item--ui .service__pic > svg {
+    width: 127px;
+    height: 94px;
+  }
+  .service-works__nav .service__item--web .service__pic {
+    width: 123px;
+    height: 93px;
+  }
+  .service-works__nav .service__item--web .service__pic > svg {
+    width: 123px;
+    height: 93px;
+  }
+  .service-works__nav .service__item--wordpress .service__pic {
+    width: 127px;
+    height: 90px;
+  }
+  .service-works__nav .service__item--wordpress .service__pic > svg {
+    width: 127px;
+    height: 90px;
+  }
+  .service-works__nav .service__pic-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+  .service-works__btns {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    -webkit-box-align: end;
+        -ms-flex-align: end;
+            align-items: flex-end;
+    gap: 32px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .service-works__title {
+    font-size: 28px;
+  }
+  .service-works__tab-btn {
+    padding: 6px 8px;
+  }
+  .service-works__tab-label {
+    font-size: 12px;
+  }
+  .service-works__work-name {
+    font-size: 26px;
+  }
+  .service-works__info {
+    padding: 32px 0;
+  }
+  .service-works__btn span {
+    font-size: 16px;
+    padding: 0 12px 12px;
+  }
+  .service-works__nav .service__item--graphic .service__pic {
+    width: 110px;
+    height: 90px;
+  }
+  .service-works__nav .service__item--graphic .service__pic > svg {
+    width: 110px;
+    height: 90px;
+  }
+  .service-works__nav .service__item--ui .service__pic {
+    width: 100px;
+    height: 74px;
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+  }
+  .service-works__nav .service__item--ui .service__pic > svg {
+    width: 100px;
+    height: 74px;
+  }
+  .service-works__nav .service__item--web .service__pic {
+    width: 97px;
+    height: 73px;
+    margin-top: 11px !important;
+    margin-bottom: 11px !important;
+  }
+  .service-works__nav .service__item--web .service__pic > svg {
+    width: 97px;
+    height: 73px;
+  }
+  .service-works__nav .service__item--wordpress .service__pic {
+    width: 100px;
+    height: 71px;
+    margin-top: 11px !important;
+    margin-bottom: 11px !important;
+  }
+  .service-works__nav .service__item--wordpress .service__pic > svg {
+    width: 100px;
+    height: 71px;
+  }
+  .service-works__nav .service__pic-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .service-works__nav {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+  .service-works__nav .nav-item {
+    width: 50%;
+  }
+  .service-works__tab-btn {
+    margin: 0 auto;
+    padding: 0;
+  }
+  .service-works__mockup-wrap {
+    border-radius: 32px;
+  }
+  .service-works__info {
+    padding: 20px 0;
+  }
+  .service-works__btns {
+    gap: 20px;
+  }
+  .service-works__btn .arrow {
+    width: 39px;
+    height: 26px;
+  }
+  .service-works__btn span {
+    width: calc(100% - 39px - 13px + 14px);
+    border-width: 1px;
+    font-size: 14px;
+    padding: 0 8px 8px;
+  }
+  .service-works__btn .curve {
+    width: 13px;
+    height: 13px;
   }
 }
 

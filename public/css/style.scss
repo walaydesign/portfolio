@@ -657,6 +657,7 @@ button {
     z-index: -1;
   }
   &--service {
+    margin-bottom: 40px;
     &::after {
       width: 110px;
       height: 88px;
@@ -664,7 +665,7 @@ button {
       background-size: contain;
       background-position: center;
       background-repeat: no-repeat;
-      left: -15%;
+      left: -5%;
       top: -25%;
     }
   }
@@ -965,11 +966,9 @@ button {
     &--graphic {
       .service {
         &__pic {
-          width: 259px;
-          height: 210px;
           > svg {
-            width: 259px;
-            height: 210px;
+          width: 254px;
+          height: 156px;
           }
         }
       }
@@ -977,13 +976,11 @@ button {
     &--ui {
       .service {
         &__pic {
-          width: 230px;
-          height: 189px;
           margin-top: 15px;
           margin-bottom: 15px;
           > svg {
-            width: 230px;
-            height: 189px;
+            width: 254px;
+            height: 140px;
           }
           &-icon {
             transform: translateX(-50%) translateY(calc(-5px - 50%));
@@ -994,13 +991,11 @@ button {
     &--web {
       .service {
         &__pic {
-          width: 228px;
-          height: 172px;
-          margin-top: 25px;
+          margin-top: 20px;
           margin-bottom: 25px;
           > svg {
-            width: 228px;
-            height: 172px;
+            width: 254px;
+            height: 140px;
           }
           &-icon {
             transform: translateX(-50%) translateY(calc(-5px - 50%));
@@ -1011,13 +1006,11 @@ button {
     &--wordpress {
       .service {
         &__pic {
-          width: 235px;
-          height: 166px;
           margin-top: 25px;
           margin-bottom: 25px;
           > svg {
-            width: 235px;
-            height: 166px;
+            width: 254px;
+            height: 140px;
           }
           &-icon {
             transform: translateX(-50%) translateY(calc(-5px - 50%));
@@ -1025,6 +1018,12 @@ button {
         }
       }
     }
+    // .service__pic {
+    //   >svg {
+    //     width: 254px !important;
+    //     height: 156px !important;
+    //   }
+    // }
   }
   .row {
     > div {
@@ -1080,8 +1079,8 @@ button {
       left: 50%;
       transform: translate(-50%, -50%);
       svg {
-        width: 55px;
-        height: 55px;
+        width: 52px;
+        height: 52px;
         margin: 0 auto 10px;
         display: block;
         path {
@@ -1208,7 +1207,7 @@ button {
   }
   @media screen and (max-width: 1199px) {
     &__item {
-      margin-bottom: 40px;
+      // margin-bottom: 40px;
     }
   }
   @media screen and (max-width: 991px) {
@@ -1216,6 +1215,11 @@ button {
       h2 {
         font-size: 20px;
       }
+    }
+  }
+  @media screen and (max-width: 767px) {
+    &__pic {
+      margin-bottom: 0;
     }
   }
   @media screen and (max-width: 575px) {
@@ -1888,6 +1892,341 @@ button {
   @media screen and (max-width: 400px) {
     > .container {
       padding: 0 20px;
+    }
+  }
+}
+
+// ===== Service Works (Merged Section) =====
+
+.service-works {
+  padding-top: 280px;
+  padding-bottom: 100px;
+  position: relative;
+
+  &__header {
+    position: relative;
+    z-index: 1;
+    margin: 0 auto 60px;
+    width: fit-content;
+    max-width: 812px;
+    width: 100%;
+  }
+
+  &__title {
+    font-family: "Prompt", sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+    color: #343434;
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+
+  &__desc {
+    // max-width: 680px;
+    color: #5a5a5a;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.8;
+    text-align: justify;
+  }
+
+  &__nav {
+    border: none;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+    gap: 0;
+  }
+
+  &__tab-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: none !important;
+    background: none !important;
+    padding: 10px 20px;
+    cursor: pointer;
+    outline: none !important;
+    box-shadow: none !important;
+
+    // Reset Y-offset on icon (originally calibrated with h3 inside blob)
+    .service__item--ui,
+    .service__item--web,
+    .service__item--wordpress {
+      .service__pic-icon {
+        transform: translate(-50%, -50%);
+      }
+    }
+
+    // Remove bottom margin on icon SVG (no h3 below it inside blob)
+    .service__pic-icon svg {
+      margin-bottom: 0;
+    }
+
+    // Default state: all blobs yellow
+    .service__pic > svg {
+      path.back  { fill: $primary-200; }
+      path.front { fill: $primary-600; }
+    }
+    .service__pic-icon path.icon-deep { fill: $primary-200; }
+
+    // Active label
+    &.active {
+      .service-works__tab-label {
+        color: $gray-900;
+        font-weight: 700;
+      }
+    }
+
+    // Hover & active: teal blob (inverted teal effect)
+    &:hover,
+    &.active {
+      .service__pic > svg {
+        path.front { fill: $secondary-100; transform: rotate(-15deg); }
+        path.back  { fill: $secondary-400; transform: rotate(15deg);  }
+      }
+      .service__pic-icon {
+        path.icon-deep  { fill: $secondary-600; }
+        path.icon-light { fill: $secondary-400; }
+      }
+    }
+  }
+
+  &__tab-label {
+    font-size: 20px;
+    font-weight: 700;
+    color: $gray-800;
+    text-align: center;
+    line-height: 1.4;
+    transition: 0.3s ease-in-out;
+    font-family: $font-signika;
+  }
+
+  &__tab-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__pane {
+    .row {
+      >div {
+        // margin-top: 40px;
+        &:first-child {
+          z-index: 1;
+        }
+      }
+    }
+  }
+
+  &__mockup-wrap {
+    position: relative;
+    border-radius: 60px;
+    overflow: hidden;
+    z-index: 20;
+  }
+
+  &__mockup-img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  &__info {
+    padding: 80px;
+    border-radius: 60px;
+    position: relative;
+    z-index: 0;
+    &::after {
+      position: absolute;
+      content: "";
+      width: calc(100% + 40px);
+      height: 100%;
+      border-radius: 60px;
+      background-image: url(../img/work-bg.png);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      z-index: -1;
+      top: 0;
+      left: -40px;
+    }
+  }
+
+  &__work-name {
+    font-size: 36px;
+    font-weight: 700;
+    color: #343434;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  &__work-desc {
+    color: #5a5a5a;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+
+  &__highlight {
+    color: #343434;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 28px;
+    line-height: 1.6;
+    border-left: 3px solid #ffad0d;
+    padding-left: 12px;
+
+    &-mark {
+      color: #ffad0d;
+      font-weight: 700;
+    }
+  }
+
+  &__btns {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    align-items: flex-start;
+  }
+
+  &__btn {
+    display: flex;
+    align-items: flex-end;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+    // white-space: nowrap;
+    font-family: $font-signika;
+    width: 100%;
+    .curve {
+      width: 26px;
+      height: 26px;
+    }
+    span {
+      padding: 0 24px 16px;
+      display: block;
+      border-bottom: 2px solid $secondary-600;
+      width: calc(100% - 26px - 78px + 14px);
+    transition: 0.3s ease-in-out;
+    line-height: 1.3;
+    }
+    .arrow {
+      width: 78px;
+      height: 52px;
+      margin-left: -14px;
+    }
+    &:hover {
+      span {
+        color: $secondary-600;
+      }
+    }
+  }
+
+  @media screen and (max-width: 1199px) {
+    .container {
+      max-width: inherit;
+    }
+    &__title { font-size: 36px; }
+    &__nav {
+      .service__item--graphic .service__pic { width: 180px; height: 147px; > svg { width: 180px; height: 147px; } }
+      .service__item--ui .service__pic      { width: 163px; height: 120px; > svg { width: 163px; height: 120px; } }
+      .service__item--web .service__pic     { width: 159px; height: 120px; > svg { width: 159px; height: 120px; } }
+      .service__item--wordpress .service__pic { width: 164px; height: 116px; > svg { width: 164px; height: 116px; } }
+    }
+    &__info {
+      padding: 52px 40px;
+    }
+    &__btn {
+      span {
+        font-size: 20px;
+      }
+    }
+  }
+
+  @media screen and (max-width: 991px) {
+    padding-top: 180px;
+    padding-bottom: 60px;
+    &__info { 
+      // padding-left: 0;
+      &::after {
+        display: none;
+      } 
+    }
+    &__tab-btn { padding: 8px 12px; }
+    &__tab-label { font-size: 12px; }
+    &__nav {
+      .service__item--graphic .service__pic { width: 140px; height: 114px; > svg { width: 140px; height: 114px; } }
+      .service__item--ui .service__pic      { width: 127px; height: 94px;  > svg { width: 127px; height: 94px;  } }
+      .service__item--web .service__pic     { width: 123px; height: 93px;  > svg { width: 123px; height: 93px;  } }
+      .service__item--wordpress .service__pic { width: 127px; height: 90px; > svg { width: 127px; height: 90px; } }
+      .service__pic-icon svg { width: 40px; height: 40px; }
+    }
+    &__btns {
+      flex-direction: row;
+      align-items: flex-end;
+      gap: 32px;
+    }
+  }
+
+  @media screen and (max-width: 767px) {
+    &__title { font-size: 28px; }
+    &__tab-btn { padding: 6px 8px; }
+    &__tab-label { font-size: 12px; }
+    &__work-name { font-size: 26px; }
+    &__info {
+      padding: 32px 0;
+    }
+    &__btn { 
+      span {
+        font-size: 16px;
+        padding: 0 12px 12px;
+      }
+     }
+    &__nav {
+      .service__item--graphic .service__pic  { width: 110px; height: 90px; > svg { width: 110px; height: 90px; } }
+      .service__item--ui .service__pic       { width: 100px; height: 74px; margin-top: 8px !important; margin-bottom: 8px !important; > svg { width: 100px; height: 74px; } }
+      .service__item--web .service__pic      { width: 97px;  height: 73px; margin-top: 11px !important; margin-bottom: 11px !important; > svg { width: 97px; height: 73px; } }
+      .service__item--wordpress .service__pic { width: 100px; height: 71px; margin-top: 11px !important; margin-bottom: 11px !important; > svg { width: 100px; height: 71px; } }
+      .service__pic-icon svg { width: 32px; height: 32px; }
+    }
+  }
+
+  @media screen and (max-width: 575px) {
+    &__nav {
+      flex-wrap: wrap;
+      .nav-item { width: 50%; }
+    }
+    &__tab-btn {
+      margin: 0 auto;
+      padding: 0;
+    }
+    &__mockup-wrap {
+      border-radius: 32px;
+    }
+    &__info {
+      padding: 20px 0;
+    }
+    &__btns {
+      // flex-direction: column;
+      gap: 20px;
+    }
+    &__btn {
+      .arrow {
+        width: 39px;
+        height: 26px;
+      }
+      span {
+        width: calc(100% - 39px - 13px + 14px);
+        border-width: 1px;
+        font-size: 14px;
+        padding: 0 8px 8px;
+      }
+      .curve {
+        width: 13px;
+        height: 13px;
+      }
     }
   }
 }

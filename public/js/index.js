@@ -4,23 +4,12 @@ $(window).on("resize scroll", function () {
 });
 function resizeHome() {
   let serviceTop = $("#service").offset().top - $(".header").height();
-  let worksTop = $("#works").offset().top - $(".header").height();
   let aboutTop = $("#about").offset().top - $(".header").height();
   let contactTop = $("#contact").offset().top - $(".header").height();
 
   // navbar
-  if ($(window).scrollTop() >= serviceTop && $(window).scrollTop() < worksTop) {
+  if ($(window).scrollTop() >= serviceTop && $(window).scrollTop() < aboutTop) {
     $(".gotoelement-service")
-      .addClass("active")
-      .parents("li")
-      .siblings("li")
-      .find(".gotoelement")
-      .removeClass("active");
-  } else if (
-    $(window).scrollTop() >= worksTop &&
-    $(window).scrollTop() < aboutTop
-  ) {
-    $(".gotoelement-works")
       .addClass("active")
       .parents("li")
       .siblings("li")
