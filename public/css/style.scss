@@ -645,7 +645,7 @@ button {
   font-family: $font-signika;
   font-weight: 700;
   letter-spacing: 0.05em;
-  font-size: 44px;
+  font-size: 2.75em;
   margin-bottom: 60px;
   position: relative;
   width: fit-content;
@@ -741,7 +741,7 @@ button {
     }
   }
   @media screen and (max-width: 500px) {
-    font-size: 36px;
+    font-size: 2.25em;
     margin-bottom: 32px;
     &--service {
       &::after {
@@ -808,7 +808,7 @@ button {
   &__heading {
     font-family: $font-signika;
     font-weight: 700;
-    font-size: 52px;
+    font-size: 3.25em;
     line-height: 1.3;
     color: $gray-900;
     margin: 0;
@@ -820,7 +820,7 @@ button {
   }
   &__description {
     margin-top: 16px;
-    font-size: 18px;
+    font-size: 1.125em;
     font-weight: 300;
     line-height: 1.7;
     color: $gray-800;
@@ -838,13 +838,13 @@ button {
     &-number {
       font-family: $font-signika;
       font-weight: 700;
-      font-size: 40px;
+      font-size: 2.5em;
       line-height: 1;
       color: $secondary-500;
       margin-bottom: 8px;
     }
     &-label {
-      font-size: 14px;
+      font-size: 0.875em;
       font-weight: 300;
       color: $gray-800;
       margin: 0;
@@ -877,17 +877,17 @@ button {
       max-width: inherit;
     }
     &__heading {
-      font-size: 36px;
+      font-size: 2.25em;
     }
     &__description {
-      font-size: 14px;
+      font-size: 0.875em;
     }
     &__stat {
       &-number {
-        font-size: 32px;
+        font-size: 2em;
       }
       &-label {
-        font-size: 12px;
+        font-size: 0.75em;
       }
     }
   }
@@ -911,13 +911,13 @@ button {
   @media screen and (max-width: 500px) {
     padding: 68px 4px 20px;
     &__heading {
-      font-size: 32px;
+      font-size: 2em;
     }
     &__stats {
-      margin-top: 24px;
+      margin-top: 1.5em;
     }
     &__visual {
-      margin-top: 32px;
+      margin-top: 2em;
     }
   }
 }
@@ -963,7 +963,7 @@ button {
     background: url(../img/hero-drip.svg) top center / 1440px 228px no-repeat;
   }
   &__item {
-    &--graphic {
+    &--branded {
       .service {
         &__pic {
           > svg {
@@ -973,11 +973,11 @@ button {
         }
       }
     }
-    &--ui {
+    &--platform {
       .service {
         &__pic {
           margin-top: 15px;
-          margin-bottom: 15px;
+          margin-bottom: 12px;
           > svg {
             width: 254px;
             height: 140px;
@@ -988,11 +988,11 @@ button {
         }
       }
     }
-    &--web {
+    &--app {
       .service {
         &__pic {
-          margin-top: 20px;
-          margin-bottom: 25px;
+          margin-top: 16px;
+          margin-bottom: 10px;
           > svg {
             width: 254px;
             height: 140px;
@@ -1006,8 +1006,8 @@ button {
     &--wordpress {
       .service {
         &__pic {
-          margin-top: 25px;
-          margin-bottom: 25px;
+          margin-top: 16px;
+          margin-bottom: 12px;
           > svg {
             width: 254px;
             height: 140px;
@@ -1018,12 +1018,6 @@ button {
         }
       }
     }
-    // .service__pic {
-    //   >svg {
-    //     width: 254px !important;
-    //     height: 156px !important;
-    //   }
-    // }
   }
   .row {
     > div {
@@ -1089,7 +1083,7 @@ button {
       }
       h3 {
         text-align: center;
-        font-size: 16px;
+        font-size: 1em;
         margin: 0;
         color: #fff;
         white-space: nowrap;
@@ -1102,7 +1096,7 @@ button {
       width: 100%;
       text-align: center;
       color: #fff;
-      font-size: 24px;
+      font-size: 1.5em;
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
@@ -1113,7 +1107,7 @@ button {
     margin: 0 auto;
     li {
       color: $gray-800;
-      font-size: 14px;
+      font-size: 0.875em;
       margin-bottom: 6px;
       font-weight: 300;
     }
@@ -1205,15 +1199,10 @@ button {
       max-width: inherit;
     }
   }
-  @media screen and (max-width: 1199px) {
-    &__item {
-      // margin-bottom: 40px;
-    }
-  }
   @media screen and (max-width: 991px) {
     &__pic {
       h2 {
-        font-size: 20px;
+        font-size: 1.25em;
       }
     }
   }
@@ -1225,19 +1214,19 @@ button {
   @media screen and (max-width: 575px) {
     &__item {
       margin: 0;
-      &--graphic {
+      &--branded {
         .service__pic {
           margin-top: 0;
           margin-bottom: 0;
         }
       }
-      &--ui {
+      &--platform {
         .service__pic {
           margin-bottom: 15px;
           margin-top: 0;
         }
       }
-      &--web {
+      &--app {
         .service__pic {
           margin-bottom: 15px;
           margin-top: 0;
@@ -1319,7 +1308,6 @@ button {
       top: 0;
       left: 0;
       transition: 0.5s ease-in-out;
-      // opacity: 0;
     }
     &-circle {
       position: absolute;
@@ -1328,7 +1316,6 @@ button {
       border-radius: 50%;
       background-color: $primary-600;
       top: 50%;
-      // right: 15%;
       transform: translateY(-50%);
       transition: 0.5s ease-in-out;
       right: 110%;
@@ -1342,6 +1329,7 @@ button {
       opacity: 0;
       left: 0%;
       width: 60%;
+      padding-top: 28px;
       &-logo {
         display: block;
         margin: 0 auto 30px;
@@ -1503,14 +1491,14 @@ button {
         text-align: center;
         margin-bottom: 10px;
         opacity: 0.7;
-        font-size: 12px;
+        font-size: 0.75em;
       }
       &-name {
         padding: 6px 20px;
         border-radius: 100px;
         border: 1px solid #fff;
         color: #fff;
-        font-size: 12px;
+        font-size: 0.75em;
         font-weight: 500;
         margin: 0 auto;
         text-align: center;
@@ -1529,7 +1517,7 @@ button {
     box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
     transition: 0.5s ease-in-out;
     &-category {
-      font-size: 13px;
+      font-size: 0.8125em;
       margin: 0;
       color: $gray-500;
       font-weight: 300;
@@ -1538,8 +1526,26 @@ button {
       color: $gray-900;
       font-family: $font-signika;
       font-weight: 700;
-      font-size: 20px;
+      font-size: 1.25em;
       margin-bottom: 4px;
+      >span {
+        position: relative;
+        padding-left: 12px;
+        font-weight: 700;
+        color: $secondary-600;
+        font-size: 14px;
+        margin-left: 4px;
+        &::before {
+          position: absolute;
+          content: "";
+          width: 3px;
+          height: 3px;
+          border-radius: 50%;
+          background-color: $gray-300;
+          top: 8px;
+          left: 0;
+        }
+      }
     }
   }
   &__more {
@@ -1683,6 +1689,30 @@ button {
       }
     }
   }
+  &__tag {
+    position: absolute;
+    margin: 0;
+    background-color: $secondary-500;
+    color: $white;
+    font-weight: 700;
+    font-family: $font-signika;
+    border-radius: 16px 16px 0 16px;
+    top: 16px;
+    left: 16px;
+    font-size: 0.875em;
+    padding: 4px 12px;
+    transition: $transition;
+    &::after {
+      position: absolute;
+      content: "";
+      width: 0;
+      height: 1.5px;
+      background-color: $secondary-700;
+      right: 0;
+      bottom: 0;
+      transition: 0.4s linear;
+    }
+  }
   @media screen and (min-width: 992px) {
     &__tab {
       &__list {
@@ -1694,7 +1724,6 @@ button {
         .works {
           &__pic {
             &-mask {
-              // opacity: 1;
               background-color: rgba(0, 0, 0, 0.7);
             }
             &-circle {
@@ -1710,6 +1739,17 @@ button {
           &__text {
             opacity: 0;
             transform: translateX(10%);
+          }
+          &__tag {
+            background-color: transparent;
+            color: $secondary-700;
+            left: 41%;
+            transform: translateX(-50%);
+            padding-left: 0;
+            padding-right: 0;
+            &::after {
+              width: 100%;
+            }
           }
         }
       }
@@ -1767,7 +1807,7 @@ button {
     &__tab {
       margin-bottom: 30px;
       &__item {
-        font-size: 14px;
+        font-size: 0.875em;
         margin: 0 7px;
       }
     }
@@ -1914,7 +1954,7 @@ button {
 
   &__title {
     font-family: "Prompt", sans-serif;
-    font-size: 44px;
+    font-size: 2.75em;
     font-weight: 700;
     color: #343434;
     margin-bottom: 20px;
@@ -1922,9 +1962,8 @@ button {
   }
 
   &__desc {
-    // max-width: 680px;
     color: #5a5a5a;
-    font-size: 15px;
+    font-size: 0.9375em;
     font-weight: 300;
     line-height: 1.8;
     text-align: justify;
@@ -1950,8 +1989,8 @@ button {
     box-shadow: none !important;
 
     // Reset Y-offset on icon (originally calibrated with h3 inside blob)
-    .service__item--ui,
-    .service__item--web,
+    .service__item--platform,
+    .service__item--app,
     .service__item--wordpress {
       .service__pic-icon {
         transform: translate(-50%, -50%);
@@ -1993,7 +2032,7 @@ button {
   }
 
   &__tab-label {
-    font-size: 20px;
+    font-size: 1.25em;
     font-weight: 700;
     color: $gray-800;
     text-align: center;
@@ -2053,7 +2092,7 @@ button {
   }
 
   &__work-name {
-    font-size: 36px;
+    font-size: 2.25em;
     font-weight: 700;
     color: #343434;
     margin-bottom: 16px;
@@ -2063,7 +2102,7 @@ button {
 
   &__work-desc {
     color: #5a5a5a;
-    font-size: 15px;
+    font-size: 0.9375em;
     font-weight: 300;
     line-height: 1.8;
     margin-bottom: 16px;
@@ -2071,7 +2110,7 @@ button {
 
   &__highlight {
     color: #343434;
-    font-size: 14px;
+    font-size: 0.875em;
     font-weight: 500;
     margin-bottom: 28px;
     line-height: 1.6;
@@ -2094,10 +2133,9 @@ button {
   &__btn {
     display: flex;
     align-items: flex-end;
-    font-size: 28px;
+    font-size: 1.75em;
     font-weight: 700;
     text-decoration: none;
-    // white-space: nowrap;
     font-family: $font-signika;
     width: 100%;
     .curve {
@@ -2128,11 +2166,11 @@ button {
     .container {
       max-width: inherit;
     }
-    &__title { font-size: 36px; }
+    &__title { font-size: 2.25em; }
     &__nav {
-      .service__item--graphic .service__pic { width: 180px; height: 147px; > svg { width: 180px; height: 147px; } }
-      .service__item--ui .service__pic      { width: 163px; height: 120px; > svg { width: 163px; height: 120px; } }
-      .service__item--web .service__pic     { width: 159px; height: 120px; > svg { width: 159px; height: 120px; } }
+      .service__item--branded .service__pic { width: 180px; height: 147px; > svg { width: 180px; height: 147px; } }
+      .service__item--platform .service__pic      { width: 163px; height: 120px; > svg { width: 163px; height: 120px; } }
+      .service__item--app .service__pic     { width: 159px; height: 120px; > svg { width: 159px; height: 120px; } }
       .service__item--wordpress .service__pic { width: 164px; height: 116px; > svg { width: 164px; height: 116px; } }
     }
     &__info {
@@ -2140,7 +2178,7 @@ button {
     }
     &__btn {
       span {
-        font-size: 20px;
+        font-size: 1.25em;
       }
     }
   }
@@ -2155,11 +2193,11 @@ button {
       } 
     }
     &__tab-btn { padding: 8px 12px; }
-    &__tab-label { font-size: 12px; }
+    &__tab-label { font-size: 0.75em; }
     &__nav {
-      .service__item--graphic .service__pic { width: 140px; height: 114px; > svg { width: 140px; height: 114px; } }
-      .service__item--ui .service__pic      { width: 127px; height: 94px;  > svg { width: 127px; height: 94px;  } }
-      .service__item--web .service__pic     { width: 123px; height: 93px;  > svg { width: 123px; height: 93px;  } }
+      .service__item--branded .service__pic { width: 140px; height: 114px; > svg { width: 140px; height: 114px; } }
+      .service__item--platform .service__pic      { width: 127px; height: 94px;  > svg { width: 127px; height: 94px;  } }
+      .service__item--app .service__pic     { width: 123px; height: 93px;  > svg { width: 123px; height: 93px;  } }
       .service__item--wordpress .service__pic { width: 127px; height: 90px; > svg { width: 127px; height: 90px; } }
       .service__pic-icon svg { width: 40px; height: 40px; }
     }
@@ -2171,23 +2209,23 @@ button {
   }
 
   @media screen and (max-width: 767px) {
-    &__title { font-size: 28px; }
+    &__title { font-size: 1.75em; }
     &__tab-btn { padding: 6px 8px; }
-    &__tab-label { font-size: 12px; }
-    &__work-name { font-size: 26px; }
+    &__tab-label { font-size: 0.75em; }
+    &__work-name { font-size: 1.625em; }
     &__info {
       padding: 32px 0;
     }
     &__btn { 
       span {
-        font-size: 16px;
+        font-size: 1em;
         padding: 0 12px 12px;
       }
      }
     &__nav {
-      .service__item--graphic .service__pic  { width: 110px; height: 90px; > svg { width: 110px; height: 90px; } }
-      .service__item--ui .service__pic       { width: 100px; height: 74px; margin-top: 8px !important; margin-bottom: 8px !important; > svg { width: 100px; height: 74px; } }
-      .service__item--web .service__pic      { width: 97px;  height: 73px; margin-top: 11px !important; margin-bottom: 11px !important; > svg { width: 97px; height: 73px; } }
+      .service__item--branded .service__pic  { width: 110px; height: 90px; > svg { width: 110px; height: 90px; } }
+      .service__item--platform .service__pic       { width: 100px; height: 74px; margin-top: 8px !important; margin-bottom: 8px !important; > svg { width: 100px; height: 74px; } }
+      .service__item--app .service__pic      { width: 97px;  height: 73px; margin-top: 11px !important; margin-bottom: 11px !important; > svg { width: 97px; height: 73px; } }
       .service__item--wordpress .service__pic { width: 100px; height: 71px; margin-top: 11px !important; margin-bottom: 11px !important; > svg { width: 100px; height: 71px; } }
       .service__pic-icon svg { width: 32px; height: 32px; }
     }
@@ -2220,7 +2258,7 @@ button {
       span {
         width: calc(100% - 39px - 13px + 14px);
         border-width: 1px;
-        font-size: 14px;
+        font-size: 0.875em;
         padding: 0 8px 8px;
       }
       .curve {
@@ -2268,12 +2306,12 @@ button {
       top: 24%;
       left: 60%;
       h3 {
-        font-size: 28px;
+        font-size: 1.75em;
         margin-bottom: 0;
       }
       p {
         margin: 0;
-        font-size: 14px;
+        font-size: 0.875em;
         opacity: 0.8;
         .br {
           display: none;
@@ -2287,7 +2325,7 @@ button {
     p {
       margin: 0;
       font-weight: 200;
-      font-size: 15px;
+      font-size: 0.9375em;
       line-height: 1.8;
       .br {
         display: none;
@@ -2368,10 +2406,10 @@ button {
     &__pic {
       &-text {
         h3 {
-          font-size: 24px;
+          font-size: 1.5em;
         }
         p {
-          font-size: 14px;
+          font-size: 0.875em;
         }
       }
     }
@@ -2400,10 +2438,10 @@ button {
       &__text {
         // top: 15%;
         h3 {
-          font-size: 20px;
+          font-size: 1.25em;
         }
         p {
-          font-size: 12px;
+          font-size: 0.75em;
         }
       }
     }
@@ -2418,7 +2456,7 @@ button {
           margin-bottom: 5px;
         }
         p {
-          font-size: 12px;
+          font-size: 0.75em;
           line-height: 1.2;
           .br {
             display: block;
@@ -2455,10 +2493,10 @@ button {
         gap: 0;
         .reviewer {
           &__name {
-            font-size: 16px;
+            font-size: 1em;
           }
           &__role {
-            font-size: 12px;
+            font-size: 0.75em;
           }
         }
       }
@@ -2468,7 +2506,7 @@ button {
   &__quote-heading {
     font-family: $font-signika;
     font-weight: 700;
-    font-size: 24px;
+    font-size: 1.5em;
     color: $gray-900;
   }
 
@@ -2484,7 +2522,7 @@ button {
   }
 
   &__quote-text {
-    font-size: 15px;
+    font-size: 0.9375em;
     font-weight: 300;
     line-height: 1.85;
     color: $gray-800;
@@ -2525,7 +2563,7 @@ button {
   }
   @media screen and (max-width: 767px) {
     &__quote-text {
-      font-size: 14px;
+      font-size: 0.875em;
       line-height: 1.6;
     }
   }
@@ -2576,11 +2614,11 @@ button {
   &__name {
     font-family: $font-signika;
     font-weight: 700;
-    font-size: 17px;
+    font-size: 1.0625em;
     color: $gray-900;
   }
   &__role {
-    font-size: 13px;
+    font-size: 0.8125em;
     font-weight: 300;
     color: $gray-600;
   }
@@ -2630,7 +2668,7 @@ button {
     color: #fff;
     font-family: $font-signika;
     font-weight: 600;
-    font-size: 12px;
+    font-size: 0.75em;
     padding: 5px 13px;
     border-radius: 0 12px 12px 12px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
@@ -2643,7 +2681,7 @@ button {
   &__heading {
     font-family: $font-signika;
     font-weight: 600;
-    font-size: 18px;
+    font-size: 1.125em;
     line-height: 1.3;
     color: $gray-900;
     text-wrap: pretty;
@@ -2654,7 +2692,7 @@ button {
   }
   &__date {
     margin-top: 12px;
-    font-size: 13px;
+    font-size: 0.8125em;
     font-weight: 300;
     color: $gray-600;
     margin: 0;
@@ -2679,7 +2717,7 @@ button {
         background-color: $secondary-500;
         padding: 6px 15px;
         color: #fff;
-        font-size: 16px;
+        font-size: 1em;
         font-family: $font-signika;
         font-weight: 500;
         transform: translate(10px, 7px);
@@ -2714,7 +2752,7 @@ button {
     span {
       color: $primary-900;
       font-family: $font-signika;
-      font-size: 20px;
+      font-size: 1.25em;
       font-weight: 700;
       margin-right: 10px;
       transition: $transition;
@@ -2847,7 +2885,7 @@ button {
     }
     &__copyright {
       text-align: left;
-      font-size: 14px;
+      font-size: 0.875em;
     }
   }
 }
@@ -2877,7 +2915,7 @@ button {
       transform-origin: center;
     }
     span {
-      font-size: 14px;
+      font-size: 0.875em;
       font-family: $font-signika;
       color: #fff;
       position: absolute;
@@ -2965,7 +3003,7 @@ button {
         display: none;
       }
       span {
-        font-size: 20px;
+        font-size: 1.25em;
         text-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
       }
     }
@@ -2997,7 +3035,7 @@ button {
 
 .page-title {
   color: #fff;
-  font-size: 56px;
+  font-size: 3.5em;
   font-weight: 700;
   position: relative;
   width: fit-content;
@@ -3020,7 +3058,7 @@ button {
     top: -25%;
   }
   @media screen and (max-width: 500px) {
-    font-size: 48px;
+    font-size: 3em;
   }
 }
 
@@ -3048,7 +3086,7 @@ button {
     &-lang {
       margin-top: 30px;
       .service__item {
-        &--graphic {
+        &--branded {
           .service__pic {
             width: 181px;
             height: 147px;
@@ -3058,7 +3096,7 @@ button {
             }
           }
         }
-        &--ui {
+        &--platform {
           .service__pic {
             width: 161px;
             height: 132px;
@@ -3068,7 +3106,7 @@ button {
             }
           }
         }
-        &--web {
+        &--app {
           .service__pic {
             width: 160px;
             height: 120px;
