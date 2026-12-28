@@ -1,53 +1,169 @@
-$(".works__tab-active").click(function() {
-    $(this).parents(".works__tab").find(".works__tab-list").slideToggle(300);
-    $(this).parents(".works__tab").toggleClass("active");
-})
-
-// let worksTabTop = $("#works__tab").offset().top - $(".header").height();
 resizeWorks();
-$(window).on("resize scroll",function(){
-    resizeWorks();  
-})
-function resizeWorks() {
-    let worksTabTop =
-      $(".page-head").height() +
-      parseInt($(".page-head").css("padding-top")) +
-      + parseInt($(".page-head").css("padding-bottom")) + parseInt($(".page-head").css("margin-bottom")) -
-        $(".header").height();
-    // console.log("page-head height=" + $(".page-head").height());
-    if($(window).scrollTop() >= worksTabTop){
-        $(".works__tab").addClass("scrolldown");
-        $(".header").addClass("worksscrolldown");
-    }else {
-        $(".works__tab").removeClass("scrolldown");
-        $(".header").removeClass("worksscrolldown");
-    }
+$(window).on("resize scroll", function () {
+  resizeWorks();
+});
 
-    if($(window).width() > 767) {
-        $(".works__tab").removeClass("active");
-        $(".works__tab-list").removeAttr("style");
-    }
+function resizeWorks() {
+  var worksTabTop =
+    $(".page-head").height() +
+    parseInt($(".page-head").css("padding-top")) +
+    parseInt($(".page-head").css("padding-bottom")) +
+    parseInt($(".page-head").css("margin-bottom")) -
+    $(".header").height();
+
+  if ($(window).scrollTop() >= worksTabTop) {
+    $(".works__tab").addClass("scrolldown");
+    $(".header").addClass("worksscrolldown");
+  } else {
+    $(".works__tab").removeClass("scrolldown");
+    $(".header").removeClass("worksscrolldown");
+  }
 }
 
-$(".works__tab-item").click(function() {
-    $(this).addClass("active").siblings(".works__tab-item").removeClass("active");
+// ── Overlay helpers ───────────────────────────────────────────────────────
+var $overlay = $("#filter-overlay");
 
-    const category = $(this).attr("class").match(/works__tab-item--(\S+)/)?.[1];
-    const $items = $(".works__item-wrap");
+function isMobile() {
+  return $(window).width() <= 767;
+}
 
-    $items.stop(true).fadeOut(150).promise().done(function() {
-        const $target = category === "all" ? $items : $(`.works__item-wrap--${category}`);
-        $target.fadeIn(200);
+function openDropdown($wrap) {
+  var $other = $wrap.is($typeWrap) ? $industryWrap : $typeWrap;
+  $other.removeClass("open");
+  $wrap.addClass("open");
+  if (isMobile()) {
+    $overlay.addClass("visible");
+    $("body").addClass("filter-open");
+  }
+}
+
+function closeAllDropdowns() {
+  $typeWrap.removeClass("open");
+  $industryWrap.removeClass("open");
+  $overlay.removeClass("visible");
+  $("body").removeClass("filter-open");
+}
+
+// ── Type dropdown (single-select / radio) ─────────────────────────────────
+var $typeWrap = $("#type-dropdown");
+var $typeBtn = $("#filter-type-btn");
+var $typeRadios = $typeWrap.find('input[type="radio"]');
+
+$typeBtn.on("click", function (e) {
+  e.stopPropagation();
+  $typeWrap.hasClass("open") ? closeAllDropdowns() : openDropdown($typeWrap);
+});
+
+$typeRadios.on("change", function () {
+  $typeBtn.find(".works__filter-multi-text").text($(this).siblings("span").text());
+  closeAllDropdowns();
+  filterWorks();
+});
+
+// ── Industry dropdown (multi-select / checkbox) ───────────────────────────
+var $industryWrap = $("#industry-dropdown");
+var $industryBtn = $("#filter-industry-btn");
+var $selectAll = $("#industry-select-all");
+var $industryCheckboxes = $industryWrap.find('input[type="checkbox"]').not($selectAll);
+var INDUSTRY_TOTAL = $industryCheckboxes.length;
+
+$industryBtn.on("click", function (e) {
+  e.stopPropagation();
+  $industryWrap.hasClass("open") ? closeAllDropdowns() : openDropdown($industryWrap);
+});
+
+// Select All / Clear All toggle
+$selectAll.on("change", function () {
+  if ($(this).is(":checked")) {
+    $industryCheckboxes.prop("checked", true);
+    $selectAll.siblings("span").text("Clear All");
+  } else {
+    $industryCheckboxes.prop("checked", false);
+    $selectAll.siblings("span").text("Select All");
+    $selectAll.removeClass("is-indeterminate");
+  }
+  updateIndustryLabel();
+  filterWorks();
+});
+
+// Individual checkboxes → sync Select All state
+$industryCheckboxes.on("change", function () {
+  var checkedCount = $industryCheckboxes.filter(":checked").length;
+  if (checkedCount === 0) {
+    $selectAll.prop("checked", false).removeClass("is-indeterminate");
+    $selectAll.siblings("span").text("Select All");
+  } else if (checkedCount === INDUSTRY_TOTAL) {
+    $selectAll.prop("checked", true).removeClass("is-indeterminate");
+    $selectAll.siblings("span").text("Clear All");
+  } else {
+    $selectAll.prop("checked", false).addClass("is-indeterminate");
+    $selectAll.siblings("span").text("Select All");
+  }
+  updateIndustryLabel();
+  filterWorks();
+});
+
+function updateIndustryLabel() {
+  var checked = $industryCheckboxes.filter(":checked");
+  var text;
+  if (checked.length === 0) {
+    text = "0 selected";
+  } else if (checked.length === INDUSTRY_TOTAL) {
+    text = "All Industries";
+  } else if (checked.length <= 2) {
+    text = checked
+      .map(function () { return $(this).siblings("span").text(); })
+      .get()
+      .join(", ");
+  } else {
+    text = checked.length + " selected";
+  }
+  $industryBtn.find(".works__filter-multi-text").text(text);
+}
+
+// ── Close on overlay click / outside click ────────────────────────────────
+$overlay.on("click", closeAllDropdowns);
+
+$(document).on("click", function (e) {
+  if (!isMobile() &&
+      !$typeWrap.is(e.target) && $typeWrap.has(e.target).length === 0 &&
+      !$industryWrap.is(e.target) && $industryWrap.has(e.target).length === 0) {
+    closeAllDropdowns();
+  }
+});
+
+// ── Filter logic ──────────────────────────────────────────────────────────
+function filterWorks() {
+  var type = $typeRadios.filter(":checked").val() || "all";
+  var selectedIndustries = $industryCheckboxes
+    .filter(":checked")
+    .map(function () { return $(this).val(); })
+    .get();
+
+  var $items = $(".works__item-wrap");
+  var $empty = $("#works-empty");
+
+  if (selectedIndustries.length === 0) {
+    $items.stop(true).fadeOut(150);
+    $empty.addClass("visible");
+    return;
+  }
+
+  $empty.removeClass("visible");
+
+  $items.stop(true).fadeOut(150).promise().done(function () {
+    var $target = $items;
+    if (type !== "all") {
+      $target = $target.filter(".works__item-wrap--" + type);
+    }
+    $target = $target.filter(function () {
+      return selectedIndustries.indexOf($(this).data("industry")) !== -1;
     });
+    $target.fadeIn(200);
+  });
+}
 
-    const headHeight = $(".page-head").height() + ($(window).width() > 500 ? 175 : 120) * 2 + 50 - 70 + 1;
-    if ($(window).scrollTop() > headHeight) {
-        $("html, body").animate({ scrollTop: headHeight }, 100);
-    }
-
-    if ($(window).width() < 768) {
-        $(".works__tab-active-text").text($(this).text());
-        $(".works__tab-list").slideUp(300);
-        $(".works__tab").removeClass("active");
-    }
-})
+// ── Init: check all industries on load ───────────────────────────────────
+$industryCheckboxes.prop("checked", true);
+$selectAll.prop("checked", true);
+$selectAll.siblings("span").text("Clear All");

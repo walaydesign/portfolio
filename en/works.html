@@ -217,38 +217,51 @@
     <main>
       <div class="works__tab" id="works__tab">
         <div class="works__tab-inner">
-          <div class="works__tab-active d-md-none">
-            <span class="works__tab-active-text">All</span>
-            <img
-              class="works__tab-active-arrow"
-              src="../public/img/chevron-down.svg"
-              alt=""
-            />
+          <div class="works__filter d-flex align-items-center justify-content-center">
+            <div class="works__filter-group">
+              <label class="works__filter-label">Type</label>
+              <div class="works__filter-select-wrap works__filter-multi-wrap" id="type-dropdown">
+                <button class="works__filter-multi-btn" type="button" id="filter-type-btn">
+                  <span class="works__filter-multi-text">All Types</span>
+                  <img class="works__filter-multi-arrow works__filter-arrow" src="../public/img/chevron-down.svg" alt="" />
+                </button>
+                <div class="works__filter-multi-dropdown" style="width: 320px">
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="all" checked /><span>All Types</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="app" /><span>App Design</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="platform" /><span>Platform Design</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="brand" /><span>Branded Website Design</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="wordpress" /><span>WordPress Design & Development</span></label>
+                </div>
+              </div>
+            </div>
+            <div class="works__filter-group">
+              <label class="works__filter-label">Industry</label>
+              <div class="works__filter-select-wrap works__filter-multi-wrap" id="industry-dropdown">
+                <button class="works__filter-multi-btn" type="button" id="filter-industry-btn">
+                  <span class="works__filter-multi-text">All Industries</span>
+                  <img class="works__filter-arrow works__filter-multi-arrow" src="../public/img/chevron-down.svg" alt="" />
+                </button>
+                <div class="works__filter-multi-dropdown">
+                  <label class="works__filter-multi-option works__filter-select-all"><input type="checkbox" id="industry-select-all" /><span>Select All</span></label>
+                  <div class="works__filter-multi-divider"></div>
+                  <div class="works__filter-multi-grid">
+                    <label class="works__filter-multi-option"><input type="checkbox" value="social-impact" /><span>Social Impact</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="retail" /><span>Retail & E-commerce</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="professional-service" /><span>Professional Service</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="art" /><span>Art</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="education" /><span>Education</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="social-networking" /><span>Social Networking</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="healthcare" /><span>Healthcare</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="finance" /><span>Finance</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="travel" /><span>Travel</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="fashion" /><span>Fashion</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="industrial-technology" /><span>Industrial & Technology</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="real-estate" /><span>Real Estate</span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <ul class="align-items-center justify-content-center works__tab-list">
-            <li class="works__tab-item works__tab-item--all active">All</li>
-            <li
-              class="works__tab-item works__tab-item--product"
-              data-target=".works__item-wrap--product"
-            >
-              Product Design
-            </li>
-            <li class="works__tab-item works__tab-item--web" data-target=".works__item-wrap--web">
-              Website Design
-            </li>
-            <li
-              class="works__tab-item works__tab-item--brand"
-              data-target=".works__item-wrap--brand"
-            >
-              Brand & Visual Design
-            </li>
-            <li
-              class="works__tab-item works__tab-item--development"
-              data-target=".works__item-wrap--development"
-            >
-              Development
-            </li>
-          </ul>
         </div>
       </div>
 
@@ -257,7 +270,7 @@
           <div class="row" data-aos="fade-up" data-aos-duration="500">
 
             <!-- CarbonWalker -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="social-impact">
               <a
                 href="https://www.behance.net/gallery/242898123/UIUX-Design-App-Design-Carbonwalker"
                 target="_blank"
@@ -271,29 +284,57 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <!-- <p class="works__tag">Social Impact</p> -->
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--carbonwalker"
                       src="../public/img/logo-carbonwalker.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      An app focusing on reducing carbon emission
-                    </p>
                     <h3 class="works__pic-hover-name">CarbonWalker</h3>
                   </div>
                 </div>
                 <div class="works__text">
                   <h3 class="works__text-name">CarbonWalker <span>Social Impact</span></h3>
-                  <p class="works__text-category">An app focusing on reducing carbon emission</p>
+                  <p class="works__text-category">An app that rewards people for choosing lower-carbon travel</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- AI Insurance -->
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="finance">
+              <a
+                href="https://www.behance.net/gallery/260079299/UIUX-Design-Insurance-SaaS-Platform"
+                target="_blank"
+                class="works__item"
+              >
+                <div class="works__pic">
+                  <img
+                    class="works__pic-img"
+                    src="../public/img/work-insurance.png"
+                    alt=""
+                  />
+                  <div class="works__pic-mask"></div>
+                  <div class="works__pic-circle"></div>
+                  <div class="works__pic-hover">
+                    <img
+                      class="works__pic-hover-logo works__pic-hover-logo--insurance"
+                      src="../public/img/logo-insurance.svg"
+                      alt=""
+                    />
+                    <h3 class="works__pic-hover-name">AI Insurance Platform</h3>
+                  </div>
+                </div>
+                <div class="works__text">
+                  <h3 class="works__text-name">AI Insurance Platform <span>Finance</span></h3>
+                  <p class="works__text-category">An AI-powered platform providing personalised insurance recommendations.</p>
                 </div>
               </a>
             </div>
 
             <!-- J&K Global Food -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--wordpress"
+              data-industry="retail"
             >
               <a
                 href="https://jandkglobalfood.com/"
@@ -308,30 +349,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Retail & Ecommerce</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--jk"
                       src="../public/img/logo-JK.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Website for a UK Food Distributor
-                    </p>
                     <h3 class="works__pic-hover-name">J&K Global Food</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">J&K Global Food</h3>
+                  <h3 class="works__text-name">J&K Global Food <span>Retail</span></h3>
                   <p class="works__text-category">
-                    Website for a UK Food Distributor
+                    A product website for a UK food distributor
                   </p>
                 </div>
               </a>
             </div>
 
             <!-- Sainsbury's -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="retail">
               <a
                 href="https://www.behance.net/gallery/221139623/Sainsburys-improving-the-omichannel-experience"
                 target="_blank"
@@ -345,25 +382,21 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Retail & Ecommerce</p>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">Improved customer's experience of purchasing healthy foods</p>
                     <h3 class="works__pic-hover-name">
                       Sainsbury's
                     </h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">
-                    Sainsbury's
-                  </h3>
-                  <p class="works__text-category">Improved customer's experience of purchasing healthy foods</p>
+                  <h3 class="works__text-name">Sainsbury's <span>Retail & E-commerce</span></h3>
+                  <p class="works__text-category">Making healthier food easier to choose, in store and online</p>
                 </div>
               </a>
             </div>
 
             <!-- Release -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="social-impact">
               <a
                 href="http://releaseforwomen.org.uk/"
                 target="_blank"
@@ -377,30 +410,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Social Impact</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--afterwork"
                       src="../public/img/logo-release.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Non-profit organisation providing mental health support for women
-                    </p>
                     <h3 class="works__pic-hover-name">Release</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Release</h3>
+                  <h3 class="works__text-name">Release <span>Social Impact</span></h3>
                   <p class="works__text-category">
-                    Non-profit organisation providing mental health support for women
+                    A website for a UK charity supporting women's mental health
                   </p>
                 </div>
               </a>
             </div>
 
             <!-- BakeryGo -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="professional-service">
               <a
                 href="https://www.behance.net/gallery/258535847/UIUX-Design-BakeryGo"
                 target="_blank"
@@ -414,30 +443,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Professional Service</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--afterwork"
                       src="../public/img/logo-BakeryGo.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      The branded website of a SaaS platform that supports bakers in building businesses 
-                    </p>
                     <h3 class="works__pic-hover-name">BakeryGo</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">BakeryGo</h3>
+                  <h3 class="works__text-name">BakeryGo <span>Professional Service</span></h3>
                   <p class="works__text-category">
-                    The branded website of a SaaS platform that supports bakers in building businesses
+                    A marketing website for software that helps bakers run their business
                   </p>
                 </div>
               </a>
             </div>
 
             <!-- TBA -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="art">
               <a
                 href="https://www.behance.net/gallery/153045035/UIUX-Design-THE-BRIDGE-ART"
                 target="_blank"
@@ -451,27 +476,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Professional Service</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--tba"
                       src="../public/img/logo-TBA.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">An artist platform</p>
                     <h3 class="works__pic-hover-name">The Bridge Art</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">The Bridge Art</h3>
-                  <p class="works__text-category">An artist platform</p>
+                  <h3 class="works__text-name">The Bridge Art <span>Art</span></h3>
+                  <p class="works__text-category">An online platform for artists to share their work</p>
                 </div>
               </a>
             </div>
 
             <!-- Grace-Joy -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress"
+              data-industry="professional-service"
             >
               <a
                 href="https://www.behance.net/gallery/244561981/UIUX-Design-Grace-Joys-Portfolio"
@@ -486,28 +510,24 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Professional Service</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--grace-joy"
                       src="../public/img/logo-grace.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Product manager's portfolio
-                    </p>
                     <h3 class="works__pic-hover-name">Grace-Joy</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Grace-Joy</h3>
-                  <p class="works__text-category">Product manager's portfolio</p>
+                  <h3 class="works__text-name">Grace-Joy <span>Professional Service</span></h3>
+                  <p class="works__text-category">A personal portfolio for a product manager</p>
                 </div>
               </a>
             </div>
 
             <!-- Hello Mandarin Journey -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="education">
               <a
                 href="https://www.behance.net/gallery/235282617/Hello-Mandarin-Journey"
                 target="_blank"
@@ -521,21 +541,19 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Social Impact</p>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">Mandarin learning Platform</p>
                     <h3 class="works__pic-hover-name">Hello Mandarin Journey</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Hello Mandarin Journey</h3>
-                  <p class="works__text-category">Mandarin learning Platform</p>
+                  <h3 class="works__text-name">Hello Mandarin Journey <span>Education</span></h3>
+                  <p class="works__text-category">A platform for learning Mandarin</p>
                 </div>
               </a>
             </div>
 
             <!-- 寵時光 Petstime -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="social-networking">
               <a
                 href="https://www.behance.net/gallery/208817037/UI-Design-Petstime"
                 target="_blank"
@@ -549,26 +567,24 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Social Networking</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--petstime"
                       src="../public/img/logo-petstime.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">A dating app for pet owners</p>
                     <h3 class="works__pic-hover-name">Petstime</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Petstime</h3>
-                  <p class="works__text-category">A dating app for pet owners</p>
+                  <h3 class="works__text-name">Petstime <span>Social Networking</span></h3>
+                  <p class="works__text-category">A social app that helps pet owners meet through their pets</p>
                 </div>
               </a>
             </div>
 
             <!-- Afterwork -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="education">
               <a
                 href="https://afterwork.com.tw/"
                 target="_blank"
@@ -582,30 +598,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Social Impact</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--afterwork"
                       src="../public/img/logo-afterwork.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Website for an adult english learning platform
-                    </p>
                     <h3 class="works__pic-hover-name">Afterwork</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Afterwork</h3>
+                  <h3 class="works__text-name">Afterwork <span>Education</span></h3>
                   <p class="works__text-category">
-                    Website for an adult english learning platform
+                    A website for adults learning English online
                   </p>
                 </div>
               </a>
             </div>
 
             <!-- Vieweave -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="social-networking">
               <a
                 href="https://www.behance.net/gallery/152441813/UIUX-design-vieweave"
                 target="_blank"
@@ -619,27 +631,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Social Networking</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--vieweave"
                       src="../public/img/logo-vieweave.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">Social discussion platform</p>
                     <h3 class="works__pic-hover-name">Veiweave</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Veiweave</h3>
-                  <p class="works__text-category">Social discussion platform</p>
+                  <h3 class="works__text-name">Veiweave <span>Social Networking</span></h3>
+                  <p class="works__text-category">A platform for sharing and discussing ideas</p>
                 </div>
               </a>
             </div>
 
             <!-- Lifestyle Dashboard -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app"
+              data-industry="healthcare"
             >
               <a
                 href="https://www.behance.net/gallery/222051297/UIUX-Design-Lifestyle-Medicine-Dashboard"
@@ -654,23 +665,21 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Healthcare</p>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">Medical data dashboard</p>
                     <h3 class="works__pic-hover-name">
                       Lifestyle Medicine Dashboard Design
                     </h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Lifestyle Medicine Dashboard Design</h3>
-                  <p class="works__text-category">Medical data dashboard</p>
+                  <h3 class="works__text-name">Lifestyle Medicine Dashboard Design <span>Healthcare</span></h3>
+                  <p class="works__text-category">A dashboard that makes patient lifestyle data easier to read</p>
                 </div>
               </a>
             </div>
 
             <!-- 跟單資產 Trading -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="finance">
               <a
                 href="https://www.behance.net/gallery/208870253/UI-Design-Trading-App"
                 target="_blank"
@@ -684,21 +693,19 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Finance</p>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">Financial product</p>
                     <h3 class="works__pic-hover-name">Trading App Design</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Trading App Design</h3>
-                  <p class="works__text-category">Financial product</p>
+                  <h3 class="works__text-name">Trading App Design <span>Finance</span></h3>
+                  <p class="works__text-category">A mobile app concept for tracking and trading investments</p>
                 </div>
               </a>
             </div>
 
             <!-- 說走就走 Just Go -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="travel">
               <a
                 href="https://www.behance.net/gallery/153627963/UIUX-Design-Just-Go-"
                 target="_blank"
@@ -712,23 +719,21 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Travel</p>
                   <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-futurelove.svg" alt="" style="width: 200px;"> -->
-                    <p class="works__pic-hover-category">Travel planning app</p>
                     <h3 class="works__pic-hover-name">Just Go</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Just Go</h3>
-                  <p class="works__text-category">Travel planning app</p>
+                  <h3 class="works__text-name">Just Go <span>Travel</span></h3>
+                  <p class="works__text-category">An app that helps travellers plan their trips</p>
                 </div>
               </a>
             </div>
 
             <!-- SF Studio -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
+              data-industry="fashion"
             >
               <a
                 href="https://www.behance.net/gallery/244610135/UIUX-Design-SF-Studio"
@@ -743,29 +748,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Fashion</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--SF"
                       src="../public/img/logo-SF.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Women's fashion manufacturer
-                    </p>
                     <h3 class="works__pic-hover-name">SF Studio</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">SF Studio</h3>
-                  <p class="works__text-category">Women's fashion manufacturer</p>
+                  <h3 class="works__text-name">SF Studio <span>Fashion</span></h3>
+                  <p class="works__text-category">A website for a womenswear manufacturer</p>
                 </div>
               </a>
             </div>
 
             <!-- 依金那 -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development works__item-wrap--product"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform works__item-wrap--wordpress"
+              data-industry="retail"
             >
               <a
                 href="https://matsudinghao.com/"
@@ -780,29 +782,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Retail & Ecommerce</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--SF"
                       src="../public/img/logo-dinghao.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Souvenir e-commerce platform
-                    </p>
                     <h3 class="works__pic-hover-name">Dinghao Food</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Dinghao Food</h3>
-                  <p class="works__text-category">Souvenir e-commerce platform</p>
+                  <h3 class="works__text-name">Dinghao Food <span>Retail & E-commerce</span></h3>
+                  <p class="works__text-category">An online shop for Taiwanese souvenirs and local food	</p>
                 </div>
               </a>
             </div>
 
             <!-- 科極 KOGI -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
+              data-industry="industrial-technology"
             >
               <a
                 href="https://www.behance.net/gallery/208599303/UI-Design-KOGI"
@@ -817,30 +816,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Industrial & Technology</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--kogi"
                       src="../public/img/logo-kogi.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Website for a touchless interaction technology company
-                    </p>
                     <h3 class="works__pic-hover-name">
                       KOGI
                     </h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">KOGI</h3>
-                  <p class="works__text-category">Website for a touchless interaction technology company</p>
+                  <h3 class="works__text-name">KOGI <span>Industrial & Technology</span></h3>
+                  <p class="works__text-category">A website redesign explaining touchless technology</p>
                 </div>
               </a>
             </div>
 
             <!-- SOMINGS -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--wordpress">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
               <a
                 href="https://walaydesign.github.io/soming/index.html"
                 target="_blank"
@@ -854,27 +849,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Industrial & Technology</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--somings"
                       src="../public/img/logo-SOMINGS.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">Bicycle manufacturing company</p>
                     <h3 class="works__pic-hover-name">SOMINGS</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">SOMINGS</h3>
-                  <p class="works__text-category">Bicycle manufacturing company</p>
+                  <h3 class="works__text-name">SOMINGS <span>Industrial & Technology</span></h3>
+                  <p class="works__text-category">A corporate website for a bicycle manufacturer</p>
                 </div>
               </a>
             </div>
 
             <!-- 培凱 Parjet -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
+              data-industry="industrial-technology"
             >
               <a
                 href="https://www.behance.net/gallery/208691593/UI-Design-B2B-Wesite"
@@ -889,28 +883,24 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Industrial & Technology</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--parjet"
                       src="../public/img/logo-parjet.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Corporate website for a manufacturer
-                    </p>
                     <h3 class="works__pic-hover-name">B2B Website Design</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">B2B Website Design</h3>
-                  <p class="works__text-category">Corporate website for a manufacturer</p>
+                  <h3 class="works__text-name">B2B Website Design <span>Industrial & Technology</span></h3>
+                  <p class="works__text-category">A corporate website for a bearing manufacturer</p>
                 </div>
               </a>
             </div>
 
             <!-- 玖都 Ninecity -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="real-estate">
               <a
                 href="https://gallerygarden.zhuliads.com"
                 target="_blank"
@@ -924,26 +914,24 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Real Estate</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--ninecity"
                       src="../public/img/logo-ninecity.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">Landing page</p>
                     <h3 class="works__pic-hover-name">Real Estate Website</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Real Estate Website</h3>
-                  <p class="works__text-category">Landing page</p>
+                  <h3 class="works__text-name">Real Estate Website <span>Real Estate</span></h3>
+                  <p class="works__text-category">A sales website for a new residential development</p>
                 </div>
               </a>
             </div>
 
             <!-- 仰沐 Yangmu -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="real-estate">
               <a
                 href="https://yangmu.zhuliads.com/"
                 target="_blank"
@@ -957,23 +945,21 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Real Estate</p>
                   <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-SOMINGS.svg" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">Landing page</p>
                     <h3 class="works__pic-hover-name">Real Estate Website</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Real Estate Website</h3>
-                  <p class="works__text-category">Landing page</p>
+                  <h3 class="works__text-name">Real Estate Website <span>Real Estate</span></h3>
+                  <p class="works__text-category">A sales website for a new residential development</p>
                 </div>
               </a>
             </div>
 
             <!-- GA -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
+              data-industry="finance"
             >
               <a
                 href="https://walaydesign.github.io/GA/"
@@ -988,28 +974,24 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Finance</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--ga"
                       src="../public/img/logo-GA.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Trading platform
-                    </p>
                     <h3 class="works__pic-hover-name">GA - Landing Page</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">GA - Landing Page</h3>
-                  <p class="works__text-category">Trading platform</p>
+                  <h3 class="works__text-name">GA - Landing Page <span>Finance</span></h3>
+                  <p class="works__text-category">A landing page for a trading platform</p>
                 </div>
               </a>
             </div>
 
             <!-- 群邑建設 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="real-estate">
               <a href="https://chiumyi.com/" target="_blank" class="works__item">
                 <div class="works__pic">
                   <img
@@ -1019,27 +1001,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Real Estate</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--quinyi"
                       src="../public/img/logo-quinyi.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">Real Estate Website</p>
                     <h3 class="works__pic-hover-name">Chuimyi</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Chuimyi</h3>
-                  <p class="works__text-category">Real Estate Website</p>
+                  <h3 class="works__text-name">Chuimyi <span>Real Estate</span></h3>
+                  <p class="works__text-category">A sales website for a new residential development</p>
                 </div>
               </a>
             </div>
 
             <!-- 元茂 Yuanmao -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
+              data-industry="finance"
             >
               <a
                 href="https://walaydesign.github.io/yuanmao/"
@@ -1054,29 +1035,26 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Finance</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--yuanmao"
                       src="../public/img/logo-yuanmao.svg"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Financial website
-                    </p>
                     <h3 class="works__pic-hover-name">Yuanmao Investment</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Yuanmao Investment</h3>
-                  <p class="works__text-category">Financial website</p>
+                  <h3 class="works__text-name">Yuanmao Investment <span>Finance</span></h3>
+                  <p class="works__text-category">A corporate website for an investment company</p>
                 </div>
               </a>
             </div>
 
             <!-- 亞生特 Yacenter -->
             <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
+              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
+              data-industry="industrial-technology"
             >
               <a
                 href="https://www.behance.net/gallery/208790475/UI-Design-B2B-Website"
@@ -1091,28 +1069,24 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Industrial & Technology</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--yacenter"
                       src="../public/img/logo-yecenter.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">
-                      Corporate website for a manufacturer
-                    </p>
                     <h3 class="works__pic-hover-name">B2B Website Design</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">B2B Website Design</h3>
-                  <p class="works__text-category">Corporate website for a manufacturer</p>
+                  <h3 class="works__text-name">B2B Website Design <span>Industrial & Technology</span></h3>
+                  <p class="works__text-category">A corporate website for a wire manufacturer</p>
                 </div>
               </a>
             </div>
 
             <!-- 在路上心理諮商所 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="healthcare">
               <a
                 href="https://onthewayheal.com/"
                 target="_blank"
@@ -1126,24 +1100,33 @@
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
-                  <p class="works__tag">Social Impact</p>
                   <div class="works__pic-hover">
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--ontheway"
                       src="../public/img/logo-ontheway.png"
                       alt=""
                     />
-                    <p class="works__pic-hover-category">A therapy clinic website</p>
                     <h3 class="works__pic-hover-name">On The Way Heal</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">On The Way Heal</h3>
-                  <p class="works__text-category">A therapy clinic website</p>
+                  <h3 class="works__text-name">On The Way Heal <span>Healthcare</span></h3>
+                  <p class="works__text-category">A website for a therapy clinic</p>
                 </div>
               </a>
             </div>
 
+          </div>
+          <div class="works__empty" id="works-empty">
+            <div class="works__empty-inner">
+              <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="20" width="56" height="42" rx="8" stroke="#d0d0d0" stroke-width="2.5" fill="none"/>
+                <path d="M8 42h14l5 8h18l5-8h14" stroke="#d0d0d0" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+                <circle cx="36" cy="10" r="5" stroke="#d0d0d0" stroke-width="2.5" fill="none"/>
+                <path d="M36 15v5" stroke="#d0d0d0" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <p class="works__empty-text">You haven't selected any industry</p>
+            </div>
           </div>
         </div>
       </div>
@@ -1297,6 +1280,7 @@
           </div>
         </footer>
     </main>
+    <div class="filter-overlay" id="filter-overlay"></div>
 
     <div class="sidebtn">
       <img

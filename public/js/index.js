@@ -132,27 +132,45 @@ if (articlesEl && window.Swiper) {
   });
 }
 
-var options1 = {
-  startVal: 0,
-  smartEasingAmount: 0,
-};
-var options2 = {
-  startVal: 0,
-  smartEasingAmount: 0,
-};
-var options3 = {
-  startVal: 0,
-  smartEasingAmount: 0,
-};
+// ── Hero Stats Carousel ───────────────────────────────────────────────────
+var statSlides  = document.querySelectorAll(".hero__stats-slide");
+var statNumBtns = document.querySelectorAll(".hero__stats-num");
+var statConfig  = [
+  { id: "stat-num-0", target: 1000, duration: 1 },
+  { id: "stat-num-1", target: 80,   duration: 1 },
+  { id: "stat-num-2", target: 29,   duration: 1 },
+];
+var currentStat = 0;
+
+function animateStatNumber(index) {
+  var cfg = statConfig[index];
+  new countUp.CountUp(cfg.id, cfg.target, {
+    startVal: 0,
+    duration: cfg.duration,
+    smartEasingAmount: 0,
+  }).start();
+}
+
+function goToStat(index) {
+  statSlides[currentStat].classList.remove("active");
+  statNumBtns[currentStat].classList.remove("active");
+  currentStat = (index + statSlides.length) % statSlides.length;
+  statSlides[currentStat].classList.add("active");
+  statNumBtns[currentStat].classList.add("active");
+  animateStatNumber(currentStat);
+}
+
+statNumBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    goToStat(parseInt(btn.getAttribute("data-slide")));
+  });
+});
+
 new Waypoint({
   element: document.querySelector(".hero__stats"),
   handler: function () {
-    var numAnim1 = new countUp.CountUp("year", 5, options1);
-    numAnim1.start();
-    var numAnim2 = new countUp.CountUp("project", 200, options2);
-    numAnim2.start();
-    var numAnim3 = new countUp.CountUp("client", 50, options3);
-    numAnim3.start();
+    animateStatNumber(0);
+    this.destroy();
   },
   offset: "80%",
 });
