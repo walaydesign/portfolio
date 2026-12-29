@@ -215,2305 +215,566 @@
     <main>
       <div class="works__tab" id="works__tab">
         <div class="works__tab-inner">
-          <div class="works__tab-active d-md-none">
-            <span class="works__tab-active-text">全部</span>
-            <img
-              class="works__tab-active-arrow"
-              src="../public/img/chevron-down.svg"
-              alt=""
-            />
+          <div class="works__filter d-flex align-items-center justify-content-center">
+            <div class="works__filter-group">
+              <label class="works__filter-label">類型</label>
+              <div class="works__filter-select-wrap works__filter-multi-wrap" id="type-dropdown">
+                <button class="works__filter-multi-btn" type="button" id="filter-type-btn">
+                  <span class="works__filter-multi-text">全部類型</span>
+                  <img class="works__filter-multi-arrow works__filter-arrow" src="../public/img/chevron-down.svg" alt="" />
+                </button>
+                <div class="works__filter-multi-dropdown" style="width: 320px">
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="all" checked /><span>全部類型</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="app" /><span>App 設計</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="platform" /><span>平台設計</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="brand" /><span>形象網站設計</span></label>
+                  <label class="works__filter-multi-option"><input type="radio" name="filter-type-radio" value="wordpress" /><span>WordPress 設計開發</span></label>
+                </div>
+              </div>
+            </div>
+            <div class="works__filter-group">
+              <label class="works__filter-label">產業</label>
+              <div class="works__filter-select-wrap works__filter-multi-wrap" id="industry-dropdown">
+                <button class="works__filter-multi-btn" type="button" id="filter-industry-btn">
+                  <span class="works__filter-multi-text">全部產業</span>
+                  <img class="works__filter-arrow works__filter-multi-arrow" src="../public/img/chevron-down.svg" alt="" />
+                </button>
+                <div class="works__filter-multi-dropdown">
+                  <label class="works__filter-multi-option works__filter-select-all"><input type="checkbox" id="industry-select-all" /><span>全選</span></label>
+                  <div class="works__filter-multi-divider"></div>
+                  <div class="works__filter-multi-grid">
+                    <label class="works__filter-multi-option"><input type="checkbox" value="social-impact" /><span>社會影響力</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="retail" /><span>零售 &amp; 電商</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="professional-service" /><span>專業服務</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="art" /><span>藝術</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="education" /><span>教育</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="social-networking" /><span>社群</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="healthcare" /><span>醫療健康</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="finance" /><span>金融</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="travel" /><span>旅遊</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="fashion" /><span>時尚</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="industrial-technology" /><span>工業 &amp; 科技</span></label>
+                    <label class="works__filter-multi-option"><input type="checkbox" value="real-estate" /><span>房地產</span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <ul class="align-items-center justify-content-center works__tab-list">
-            <li class="works__tab-item works__tab-item--all active">全部</li>
-            <li
-              class="works__tab-item works__tab-item--product"
-              data-target=".works__item-wrap--product"
-            >
-              平台系統設計
-            </li>
-            <li class="works__tab-item works__tab-item--web" data-target=".works__item-wrap--web">
-              形象網站設計
-            </li>
-            <li
-              class="works__tab-item works__tab-item--brand"
-              data-target=".works__item-wrap--brand"
-            >
-              品牌/視覺設計
-            </li>
-            <li
-              class="works__tab-item works__tab-item--development"
-              data-target=".works__item-wrap--development"
-            >
-              網站開發
-            </li>
-          </ul>
         </div>
       </div>
 
       <div class="works works--inner">
         <div class="container">
           <div class="row" data-aos="fade-up" data-aos-duration="500">
-
             <!-- CarbonWalker -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/242898123/UIUX-Design-App-Design-Carbonwalker"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="social-impact">
+              <a href="https://www.behance.net/gallery/242898123/UIUX-Design-App-Design-Carbonwalker" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-carbonwalker.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-carbonwalker.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--carbonwalker"
-                      src="../public/img/logo-carbonwalker.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      減碳App
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--carbonwalker" src="../public/img/logo-carbonwalker.png" alt="" />
                     <h3 class="works__pic-hover-name">CarbonWalker</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">CarbonWalker</h3>
-                  <p class="works__text-category">減碳App</p>
+                  <h3 class="works__text-name">CarbonWalker <span>社會影響力</span></h3>
+                  <p class="works__text-category">鼓勵用戶選擇低碳交通方式的減碳應用程式</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- AI Insurance -->
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="finance">
+              <a href="https://www.behance.net/gallery/260079299/UIUX-Design-Insurance-SaaS-Platform" target="_blank" class="works__item">
+                <div class="works__pic">
+                  <img class="works__pic-img" src="../public/img/work-insurance.png" alt="" />
+                  <div class="works__pic-mask"></div>
+                  <div class="works__pic-circle"></div>
+                  <div class="works__pic-hover">
+                    <img class="works__pic-hover-logo works__pic-hover-logo--insurance" src="../public/img/logo-insurance.svg" alt="" />
+                    <h3 class="works__pic-hover-name">AI Insurance Platform</h3>
+                  </div>
+                </div>
+                <div class="works__text">
+                  <h3 class="works__text-name">AI Insurance Platform <span>金融</span></h3>
+                  <p class="works__text-category">AI 驅動的個人化保險推薦平台</p>
                 </div>
               </a>
             </div>
 
             <!-- J&K Global Food -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
-            >
-              <a
-                href="https://jandkglobalfood.com/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="retail">
+              <a href="https://jandkglobalfood.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-J&K.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-J&K.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--jk"
-                      src="../public/img/logo-JK.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      英國食品中盤商官網
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--jk" src="../public/img/logo-JK.png" alt="" />
                     <h3 class="works__pic-hover-name">J&K Global Food</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">J&K Global Food</h3>
-                  <p class="works__text-category">
-                    英國食品中盤商官網
-                  </p>
+                  <h3 class="works__text-name">J&K Global Food <span>零售 &amp; 電商</span></h3>
+                  <p class="works__text-category">英國食品中盤商官網</p>
                 </div>
               </a>
             </div>
 
             <!-- Sainsbury's -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/221139623/Sainsburys-improving-the-omichannel-experience"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="retail">
+              <a href="https://www.behance.net/gallery/221139623/Sainsburys-improving-the-omichannel-experience" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-sainsbury.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-sainsbury.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">優化客戶購買健康食品的體驗</p>
-                    <h3 class="works__pic-hover-name">
-                      Sainsbury's
-                    </h3>
+                    <h3 class="works__pic-hover-name">Sainsbury's</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">
-                    Sainsbury's
-                  </h3>
+                  <h3 class="works__text-name">Sainsbury's <span>零售 &amp; 電商</span></h3>
                   <p class="works__text-category">優化客戶購買健康食品的體驗</p>
                 </div>
               </a>
             </div>
 
-            <!-- TBA -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/153045035/UIUX-Design-THE-BRIDGE-ART"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-TBA.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--tba"
-                      src="../public/img/logo-TBA.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">藝術家平台</p>
-                    <h3 class="works__pic-hover-name">The Bridge Art</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">The Bridge Art</h3>
-                  <p class="works__text-category">藝術家平台</p>
-                </div>
-              </a>
-            </div>
-
             <!-- Release -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="http://releaseforwomen.org.uk/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="social-impact">
+              <a href="http://releaseforwomen.org.uk/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-release.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-release.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--afterwork"
-                      src="../public/img/logo-release.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      英國婦女團體諮商非營利組織
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-release.png" alt="" />
                     <h3 class="works__pic-hover-name">Release</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Release</h3>
-                  <p class="works__text-category">
-                    英國婦女團體諮商非營利組織
-                  </p>
+                  <h3 class="works__text-name">Release <span>社會影響力</span></h3>
+                  <p class="works__text-category">英國婦女心理健康慈善機構網站</p>
                 </div>
               </a>
             </div>
 
             <!-- BakeryGo -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://www.behance.net/gallery/258535847/UIUX-Design-BakeryGo"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="professional-service">
+              <a href="https://www.behance.net/gallery/258535847/UIUX-Design-BakeryGo" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-bakerygo-inner.png"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-bakerygo-inner.png" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--afterwork"
-                      src="../public/img/logo-BakeryGo.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      協助麵包師創業的SaaS平台形象官網
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-BakeryGo.png" alt="" />
                     <h3 class="works__pic-hover-name">BakeryGo</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">BakeryGo</h3>
-                  <p class="works__text-category">
-                    協助麵包師創業的SaaS平台形象官網
-                  </p>
+                  <h3 class="works__text-name">BakeryGo <span>專業服務</span></h3>
+                  <p class="works__text-category">協助麵包師創業的SaaS平台形象官網</p>
+                </div>
+              </a>
+            </div>
+
+            <!-- TBA -->
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="art">
+              <a href="https://www.behance.net/gallery/153045035/UIUX-Design-THE-BRIDGE-ART" target="_blank" class="works__item">
+                <div class="works__pic">
+                  <img class="works__pic-img" src="../public/img/works-TBA.webp" alt="" />
+                  <div class="works__pic-mask"></div>
+                  <div class="works__pic-circle"></div>
+                  <div class="works__pic-hover">
+                    <img class="works__pic-hover-logo works__pic-hover-logo--tba" src="../public/img/logo-TBA.png" alt="" />
+                    <h3 class="works__pic-hover-name">The Bridge Art</h3>
+                  </div>
+                </div>
+                <div class="works__text">
+                  <h3 class="works__text-name">The Bridge Art <span>藝術</span></h3>
+                  <p class="works__text-category">藝術家線上分享平台</p>
                 </div>
               </a>
             </div>
 
             <!-- Grace-Joy -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
-            >
-              <a
-                href="https://www.behance.net/gallery/244561981/UIUX-Design-Grace-Joys-Portfolio"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="professional-service">
+              <a href="https://www.behance.net/gallery/244561981/UIUX-Design-Grace-Joys-Portfolio" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-Grace-Joy.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-Grace-Joy.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--grace-joy"
-                      src="../public/img/logo-grace.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      產品經理作品集
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--grace-joy" src="../public/img/logo-grace.png" alt="" />
                     <h3 class="works__pic-hover-name">Grace-Joy</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Grace-Joy</h3>
-                  <p class="works__text-category">產品經理作品集</p>
+                  <h3 class="works__text-name">Grace-Joy <span>專業服務</span></h3>
+                  <p class="works__text-category">產品經理個人作品集網站</p>
                 </div>
               </a>
             </div>
 
             <!-- Hello Mandarin Journey -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/235282617/Hello-Mandarin-Journey"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="education">
+              <a href="https://www.behance.net/gallery/235282617/Hello-Mandarin-Journey" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-mandarin.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-mandarin.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">中文學習平台</p>
                     <h3 class="works__pic-hover-name">Hello Mandarin Journey</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Hello Mandarin Journey</h3>
+                  <h3 class="works__text-name">Hello Mandarin Journey <span>教育</span></h3>
                   <p class="works__text-category">中文學習平台</p>
                 </div>
               </a>
             </div>
 
             <!-- 寵時光 Petstime -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/208817037/UI-Design-Petstime"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="social-networking">
+              <a href="https://www.behance.net/gallery/208817037/UI-Design-Petstime" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-petstime.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-petstime.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--petstime"
-                      src="../public/img/logo-petstime.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">寵物飼主的交友平台</p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--petstime" src="../public/img/logo-petstime.svg" alt="" />
                     <h3 class="works__pic-hover-name">Petstime</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Petstime</h3>
-                  <p class="works__text-category">寵物飼主的交友平台</p>
+                  <h3 class="works__text-name">Petstime <span>社群</span></h3>
+                  <p class="works__text-category">寵物飼主交友社群App</p>
                 </div>
               </a>
             </div>
 
             <!-- Afterwork -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://afterwork.com.tw/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="education">
+              <a href="https://afterwork.com.tw/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-afterwork.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-afterwork.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--afterwork"
-                      src="../public/img/logo-afterwork.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      成人英語線上平台官網
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-afterwork.svg" alt="" />
                     <h3 class="works__pic-hover-name">Afterwork</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Afterwork</h3>
-                  <p class="works__text-category">
-                    成人英語線上平台官網
-                  </p>
+                  <h3 class="works__text-name">Afterwork <span>教育</span></h3>
+                  <p class="works__text-category">成人英語線上學習平台官網</p>
                 </div>
               </a>
             </div>
 
             <!-- Vieweave -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/152441813/UIUX-design-vieweave"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="social-networking">
+              <a href="https://www.behance.net/gallery/152441813/UIUX-design-vieweave" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-viewweave.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-viewweave.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--vieweave"
-                      src="../public/img/logo-vieweave.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">社群媒體討論平台</p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--vieweave" src="../public/img/logo-vieweave.svg" alt="" />
                     <h3 class="works__pic-hover-name">Veiweave</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Veiweave</h3>
-                  <p class="works__text-category">社群媒體討論平台</p>
+                  <h3 class="works__text-name">Veiweave <span>社群</span></h3>
+                  <p class="works__text-category">社群媒體討論交流平台</p>
                 </div>
               </a>
             </div>
 
             <!-- Lifestyle Dashboard -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product"
-            >
-              <a
-                href="https://www.behance.net/gallery/222051297/UIUX-Design-Lifestyle-Medicine-Dashboard"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="healthcare">
+              <a href="https://www.behance.net/gallery/222051297/UIUX-Design-Lifestyle-Medicine-Dashboard" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-LM.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-LM.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">醫療資訊儀錶板設計</p>
-                    <h3 class="works__pic-hover-name">
-                      Lifestyle Medicine 儀表板設計
-                    </h3>
+                    <h3 class="works__pic-hover-name">Lifestyle Medicine 儀表板設計</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Lifestyle Medicine 儀表板設計</h3>
-                  <p class="works__text-category">醫療資訊儀錶板設計</p>
+                  <h3 class="works__text-name">Lifestyle Medicine 儀表板設計 <span>醫療健康</span></h3>
+                  <p class="works__text-category">讓病患生活習慣數據更易讀的儀表板</p>
                 </div>
               </a>
             </div>
 
             <!-- 跟單資產 Trading -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/208870253/UI-Design-Trading-App"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="finance">
+              <a href="https://www.behance.net/gallery/208870253/UI-Design-Trading-App" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-trade.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-trade.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-doublelake.svg" alt="" style="width: 120px;"> -->
-                    <p class="works__pic-hover-category">金融交易產品</p>
                     <h3 class="works__pic-hover-name">跟單資產App</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">跟單資產App</h3>
-                  <p class="works__text-category">金融交易產品</p>
+                  <h3 class="works__text-name">跟單資產App <span>金融</span></h3>
+                  <p class="works__text-category">追蹤與交易投資的手機應用程式</p>
                 </div>
               </a>
             </div>
 
             <!-- 說走就走 Just Go -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/153627963/UIUX-Design-Just-Go-"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="travel">
+              <a href="https://www.behance.net/gallery/153627963/UIUX-Design-Just-Go-" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-justgo.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-justgo.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-futurelove.svg" alt="" style="width: 200px;"> -->
-                    <p class="works__pic-hover-category">旅遊規劃App</p>
                     <h3 class="works__pic-hover-name">說走就走</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">說走就走</h3>
-                  <p class="works__text-category">旅遊規劃App</p>
+                  <h3 class="works__text-name">說走就走 <span>旅遊</span></h3>
+                  <p class="works__text-category">協助旅行者規劃行程的App</p>
                 </div>
               </a>
             </div>
 
             <!-- SF Studio -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/244610135/UIUX-Design-SF-Studio"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="fashion">
+              <a href="https://www.behance.net/gallery/244610135/UIUX-Design-SF-Studio" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-SF.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-SF.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--SF"
-                      src="../public/img/logo-SF.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      女性服飾製造商
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--SF" src="../public/img/logo-SF.svg" alt="" />
                     <h3 class="works__pic-hover-name">SF Studio</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">SF Studio</h3>
-                  <p class="works__text-category">女性服飾製造商</p>
+                  <h3 class="works__text-name">SF Studio <span>時尚</span></h3>
+                  <p class="works__text-category">女性服飾製造商官網</p>
                 </div>
               </a>
             </div>
 
             <!-- 依金那 -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development works__item-wrap--product"
-            >
-              <a
-                href="https://matsudinghao.com/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform works__item-wrap--wordpress" data-industry="retail">
+              <a href="https://matsudinghao.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-dinghao.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-dinghao.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--SF"
-                      src="../public/img/logo-dinghao.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      馬祖伴手禮電商平台
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--SF" src="../public/img/logo-dinghao.png" alt="" />
                     <h3 class="works__pic-hover-name">馬祖依金那</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">馬祖依金那</h3>
+                  <h3 class="works__text-name">馬祖依金那 <span>零售 &amp; 電商</span></h3>
                   <p class="works__text-category">馬祖伴手禮電商平台</p>
                 </div>
               </a>
             </div>
 
             <!-- 科極 KOGI -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/208599303/UI-Design-KOGI"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
+              <a href="https://www.behance.net/gallery/208599303/UI-Design-KOGI" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-kogi.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-kogi.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--kogi"
-                      src="../public/img/logo-kogi.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      懸浮觸控系統開發商網站
-                    </p>
-                    <h3 class="works__pic-hover-name">
-                      柯極互動
-                    </h3>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--kogi" src="../public/img/logo-kogi.svg" alt="" />
+                    <h3 class="works__pic-hover-name">柯極互動</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">柯極互動</h3>
-                  <p class="works__text-category">懸浮觸控系統開發商網站</p>
+                  <h3 class="works__text-name">柯極互動 <span>工業 &amp; 科技</span></h3>
+                  <p class="works__text-category">懸浮觸控系統開發商網站改版</p>
                 </div>
               </a>
             </div>
 
             <!-- SOMINGS -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--wordpress">
-              <a
-                href="https://walaydesign.github.io/soming/index.html"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
+              <a href="https://walaydesign.github.io/soming/index.html" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-soming.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-soming.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--somings"
-                      src="../public/img/logo-SOMINGS.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">腳踏車製造商</p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--somings" src="../public/img/logo-SOMINGS.svg" alt="" />
                     <h3 class="works__pic-hover-name">SOMINGS</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">SOMINGS</h3>
-                  <p class="works__text-category">腳踏車製造商</p>
+                  <h3 class="works__text-name">SOMINGS <span>工業 &amp; 科技</span></h3>
+                  <p class="works__text-category">腳踏車製造商企業官網</p>
                 </div>
               </a>
             </div>
 
             <!-- 培凱 Parjet -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/208691593/UI-Design-B2B-Wesite"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
+              <a href="https://www.behance.net/gallery/208691593/UI-Design-B2B-Wesite" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-parjet.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-parjet.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--parjet"
-                      src="../public/img/logo-parjet.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      製造商形象官網
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--parjet" src="../public/img/logo-parjet.png" alt="" />
                     <h3 class="works__pic-hover-name">B2B網站設計</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">B2B網站設計</h3>
-                  <p class="works__text-category">製造商形象官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- DXhero -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand"
-            >
-              <a
-                href="https://www.behance.net/gallery/221187055/Digital-Business-Logo-Design"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-dxhero.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <p class="works__pic-hover-category">數位轉型服務企業</p>
-                    <h3 class="works__pic-hover-name">數位產品企業logo設計</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">數位產品企業logo設計</h3>
-                  <p class="works__text-category">數位轉型服務企業</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 財來也 -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://cailaiyesport.com/event/Pro"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-wealth-come.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--SF"
-                      src="../public/img/logo-wealth-come.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      帶有中國富貴喜氣的設計風格
-                    </p>
-                    <h3 class="works__pic-hover-name">財來也運彩分析網</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">財來也運彩分析網</h3>
-                  <p class="works__text-category">帶有中國富貴喜氣的設計風格</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 和大工業 Hota -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://www.hota.com.tw/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-hota.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--hota"
-                      src="../public/img/logo-hota.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">工業產品製造商官網</p>
-                    <h3 class="works__pic-hover-name">和大工業</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">和大工業</h3>
-                  <p class="works__text-category">工業產品製造商官網</p>
+                  <h3 class="works__text-name">B2B網站設計 <span>工業 &amp; 科技</span></h3>
+                  <p class="works__text-category">軸承製造商企業官網</p>
                 </div>
               </a>
             </div>
 
             <!-- 玖都 Ninecity -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://gallerygarden.zhuliads.com"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="real-estate">
+              <a href="https://gallerygarden.zhuliads.com" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-ninecities.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-ninecities.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--ninecity"
-                      src="../public/img/logo-ninecity.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">Landing page</p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--ninecity" src="../public/img/logo-ninecity.svg" alt="" />
                     <h3 class="works__pic-hover-name">Real Estate Website</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">Real Estate Website</h3>
-                  <p class="works__text-category">Landing page</p>
+                  <h3 class="works__text-name">Real Estate Website <span>房地產</span></h3>
+                  <p class="works__text-category">新建案銷售網站</p>
                 </div>
               </a>
             </div>
 
             <!-- 仰沐 Yangmu -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://yangmu.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="real-estate">
+              <a href="https://yangmu.zhuliads.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yangmu.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-yangmu.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-SOMINGS.svg" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">Landing page</p>
-                    <h3 class="works__pic-hover-name">仰沐(建案網站)</h3>
+                    <h3 class="works__pic-hover-name">仰沐（建案網站）</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">仰沐(建案網站)</h3>
-                  <p class="works__text-category">Landing page</p>
+                  <h3 class="works__text-name">仰沐（建案網站） <span>房地產</span></h3>
+                  <p class="works__text-category">新建案銷售網站</p>
                 </div>
               </a>
             </div>
 
             <!-- GA -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://walaydesign.github.io/GA/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="finance">
+              <a href="https://walaydesign.github.io/GA/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-GA.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-GA.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--ga"
-                      src="../public/img/logo-GA.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      金融交易平台著陸頁
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--ga" src="../public/img/logo-GA.svg" alt="" />
                     <h3 class="works__pic-hover-name">GA - Landing Page</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">GA - Landing Page</h3>
+                  <h3 class="works__text-name">GA - Landing Page <span>金融</span></h3>
                   <p class="works__text-category">金融交易平台著陸頁</p>
                 </div>
               </a>
             </div>
 
             <!-- 群邑建設 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="real-estate">
               <a href="https://chiumyi.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-Quinyi.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-Quinyi.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--quinyi"
-                      src="../public/img/logo-quinyi.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案形象官網</p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--quinyi" src="../public/img/logo-quinyi.svg" alt="" />
                     <h3 class="works__pic-hover-name">群邑建設</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">群邑建設</h3>
+                  <h3 class="works__text-name">群邑建設 <span>房地產</span></h3>
                   <p class="works__text-category">建案形象官網</p>
                 </div>
               </a>
             </div>
 
-            <!-- 大隱 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://dayin.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-bighide.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--bighide"
-                      src="../public/img/logo-bighide.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">大隱</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">大隱</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 鼎金 Ding Jin -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
-            >
-              <a
-                href="https://walaydesign.github.io/dingjin/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-dingjin.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--dingjin"
-                      src="../public/img/logo-dingjin.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      金融服務平台官網
-                    </p>
-                    <h3 class="works__pic-hover-name">鼎金國際證券</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">鼎金國際證券</h3>
-                  <p class="works__text-category">金融服務平台官網</p>
-                </div>
-              </a>
-            </div>
-
             <!-- 元茂 Yuanmao -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
-            >
-              <a
-                href="https://walaydesign.github.io/yuanmao/"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="finance">
+              <a href="https://walaydesign.github.io/yuanmao/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yuanmao.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-yuanmao.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yuanmao"
-                      src="../public/img/logo-yuanmao.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      金融服務平台官網
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--yuanmao" src="../public/img/logo-yuanmao.svg" alt="" />
                     <h3 class="works__pic-hover-name">元茂投資理財</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">元茂投資理財</h3>
-                  <p class="works__text-category">金融服務平台官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 昀真馥田 Yjfutian -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://yjfutian.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yjfutian.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yjfutian"
-                      src="../public/img/logo-yjfutian.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">昀真馥田</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">昀真馥田</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 在路上心理諮商所 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://onthewayheal.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-on-the-way.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--ontheway"
-                      src="../public/img/logo-ontheway.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">心理諮商所官方網站</p>
-                    <h3 class="works__pic-hover-name">在路上心理諮商所</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">在路上心理諮商所</h3>
-                  <p class="works__text-category">心理諮商所官方網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 運彩007 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://007taiwan.com/event/Pro"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-007.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yjfutian"
-                      src="../public/img/logo-007.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">運彩分析網</p>
-                    <h3 class="works__pic-hover-name">007</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">007</h3>
-                  <p class="works__text-category">運彩分析網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 嘉義遊程 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://walaydesign.github.io/chiayi/zh/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-chiayi.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yjfutian"
-                      src="../public/img/logo-chiayi.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">嘉義縣觀光網站</p>
-                    <h3 class="works__pic-hover-name">嘉義遊程</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">嘉義遊程</h3>
-                  <p class="works__text-category">嘉義縣觀光網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 權威 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://shuncaisport.com/event/Pro"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-power.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yjfutian"
-                      src="../public/img/logo-power.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">深色以及現代感的網站風格</p>
-                    <h3 class="works__pic-hover-name">權威運彩分析網</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">權威運彩分析網</h3>
-                  <p class="works__text-category">深色以及現代感的網站風格</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 諾境 Nozin -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
-            >
-              <a href="https://nozin.tw/" target="_blank" class="works__item">
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-nozin.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--nozin"
-                      src="../public/img/logo-nozin.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      環保服務公司
-                    </p>
-                    <h3 class="works__pic-hover-name">諾境</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">諾境</h3>
-                  <p class="works__text-category">環保服務公司</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 元盛 Yuansheng -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208873573/Yuansheng-Wealth-Management"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yuansheng.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-fairsun.svg" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">金融類logo</p>
-                    <h3 class="works__pic-hover-name">元盛理財顧問</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">元盛理財顧問</h3>
-                  <p class="works__text-category">金融類logo</p>
+                  <h3 class="works__text-name">元茂投資理財 <span>金融</span></h3>
+                  <p class="works__text-category">投資公司企業官網</p>
                 </div>
               </a>
             </div>
 
             <!-- 亞生特 Yacenter -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/208790475/UI-Design-B2B-Website"
-                target="_blank"
-                class="works__item"
-              >
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
+              <a href="https://www.behance.net/gallery/208790475/UI-Design-B2B-Website" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yacenter.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/works-yacenter.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yacenter"
-                      src="../public/img/logo-yecenter.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      製造商形象官網
-                    </p>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--yacenter" src="../public/img/logo-yecenter.png" alt="" />
                     <h3 class="works__pic-hover-name">B2B網站設計</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">B2B網站設計</h3>
-                  <p class="works__text-category">製造商形象官網</p>
+                  <h3 class="works__text-name">B2B網站設計 <span>工業 &amp; 科技</span></h3>
+                  <p class="works__text-category">電線製造商企業官網</p>
                 </div>
               </a>
             </div>
 
-            <!-- 青森活 Nature Life -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development works__item-wrap--naturelife"
-            >
-              <a
-                href="https://naturelife.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
+            <!-- 在路上心理諮商所 -->
+            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="healthcare">
+              <a href="https://onthewayheal.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-natureforestlife.webp"
-                    alt=""
-                  />
+                  <img class="works__pic-img" src="../public/img/work-on-the-way.webp" alt="" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--naturelife"
-                      src="../public/img/logo-naturelife.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案電子展版</p>
-                    <h3 class="works__pic-hover-name">青森活</h3>
+                    <img class="works__pic-hover-logo works__pic-hover-logo--ontheway" src="../public/img/logo-ontheway.png" alt="" />
+                    <h3 class="works__pic-hover-name">在路上心理諮商所</h3>
                   </div>
                 </div>
                 <div class="works__text">
-                  <h3 class="works__text-name">青森活</h3>
-                  <p class="works__text-category">建案電子展版</p>
+                  <h3 class="works__text-name">在路上心理諮商所 <span>醫療健康</span></h3>
+                  <p class="works__text-category">心理諮商所官方網站</p>
                 </div>
               </a>
             </div>
 
-            <!-- 蔓森活 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://cozyliving.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-cranberrylife.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--cranberry"
-                      src="../public/img/logo-cozyliving.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">蔓森活</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">蔓森活</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 大鎪科技 Richsou -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/208785833/UI-Design-B2B-Website"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-richsu.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--richsou"
-                      src="../public/img/logo-richsou.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      製造商形象官網
-                    </p>
-                    <h3 class="works__pic-hover-name">B2B網站設計</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">B2B網站設計</h3>
-                  <p class="works__text-category">製造商形象官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 元茂 Yuamao -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208873487/Logo-Design-Yuanmao-Investment"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yuanmaologo.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-fairsun.svg" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">Logo Design</p>
-                    <h3 class="works__pic-hover-name">元茂投資理財</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">元茂投資理財</h3>
-                  <p class="works__text-category">Logo Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 食安優化 Food Safe -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://www.foodsafe.com.tw/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/work-food-safe.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--food-safe"
-                      src="../public/img/logo-food-safe.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">食品安全優化</p>
-                    <h3 class="works__pic-hover-name">食安優化有限公司</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">食安優化有限公司</h3>
-                  <p class="works__text-category">食品安全優化</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 好朋友長照機構 Good Friend -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208871703/Logo-Design-Long-Term-Care-Institution"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-goodfriend.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-fairsun.svg" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">Logo Design</p>
-                    <h3 class="works__pic-hover-name">好朋友長照機構</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">好朋友長照機構</h3>
-                  <p class="works__text-category">Logo Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 西柏里 Sparkly -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://sparkly.com.tw/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-sparkly.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--sparkly"
-                      src="../public/img/logo-sparkly.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">設計公司官網</p>
-                    <h3 class="works__pic-hover-name">西柏里</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">西柏里</h3>
-                  <p class="works__text-category">設計公司官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 羿鑫科技 SDB -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://www.behance.net/gallery/208973611/UI-Design-SDB"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-sdb.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--sdb"
-                      src="../public/img/logo-SDB.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">軟體科技公司</p>
-                    <h3 class="works__pic-hover-name">羿鑫科技</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">羿鑫科技</h3>
-                  <p class="works__text-category">軟體科技公司</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 北平精密 Peiping -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/208695449/UI-Design-B2B-Website"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-peiping.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--peiping"
-                      src="../public/img/logo-peiping.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      製造商形象官網
-                    </p>
-                    <h3 class="works__pic-hover-name">B2B 網站設計</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">B2B 網站設計</h3>
-                  <p class="works__text-category">製造商形象官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 鼎鑫 Dingxin -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development"
-            >
-              <a
-                href="https://walaydesign.github.io/dingxin/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-dingxin.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--dingxin"
-                      src="../public/img/logo-dingxin.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      金融平台官網
-                    </p>
-                    <h3 class="works__pic-hover-name">鼎鑫交易平台</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">鼎鑫交易平台</h3>
-                  <p class="works__text-category">金融平台官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 巍揚 Global Esprit -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--development">
-              <a
-                href="https://www.globalesprit.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-globalesprit.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--global"
-                      src="../public/img/logo-globalsprit.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">泳鏡製造商</p>
-                    <h3 class="works__pic-hover-name">巍揚實業股份有限公司</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">巍揚實業股份有限公司</h3>
-                  <p class="works__text-category">泳鏡製造商</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 昌平炸雞王 Changping -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://cpfc2001.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-changping.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--changping"
-                      src="../public/img/logo-changping.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">炸雞店</p>
-                    <h3 class="works__pic-hover-name">昌平炸雞王</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">昌平炸雞王</h3>
-                  <p class="works__text-category">炸雞店</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 印象好好 Good Impression -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://sociallife.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-goodimpression.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--impression"
-                      src="../public/img/logo-goodimpression.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">印象好好</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">印象好好</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 國際世佳 SGCAM -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://www.behance.net/gallery/208788807/UI-Design-B2B-Website"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-SGCAM.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--sgcam"
-                      src="../public/img/logo-SGCAM.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">
-                      製造商形象官網
-                    </p>
-                    <h3 class="works__pic-hover-name">B2B網站設計</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">B2B網站設計</h3>
-                  <p class="works__text-category">製造商形象官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 郁成企業 Yucheng -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://walaydesign.github.io/yucheng/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-yucheng.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--yucheng"
-                      src="../public/img/logo-yucheng.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">製造商形象官網</p>
-                    <h3 class="works__pic-hover-name">郁成企業</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">郁成企業</h3>
-                  <p class="works__text-category">製造商形象官網</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 双湖薈 Double Lake -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://doublelake.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-dubblelake.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--doublelake"
-                      src="../public/img/logo-doublelake.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">双湖薈</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">双湖薈</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 藍海Villa Bluocean -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://blueocean6.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-blueocean.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--blueocean"
-                      src="../public/img/logo-blueocean.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">藍海Villa</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">藍海Villa</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 房仲 Real Estate Agency -->
-            <div
-              class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web"
-            >
-              <a
-                href="https://walaydesign.github.io/real-estate-agency/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-realestate.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-white.svg" alt=""> -->
-                    <p class="works__pic-hover-category">
-                      冷色系風格
-                    </p>
-                    <h3 class="works__pic-hover-name">房屋仲介官方網站</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">房屋仲介官方網站</h3>
-                  <p class="works__text-category">冷色系風格</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 東森 Eastern -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://walaydesign.github.io/eastern/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-eastern.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--eastern"
-                      src="../public/img/logo-eastern.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">保養品直銷</p>
-                    <h3 class="works__pic-hover-name">東森直銷電商</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">東森直銷電商</h3>
-                  <p class="works__text-category">保養品直銷</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 戀戀未來 Future Love -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/209035575/Email-Design-Future-Love"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-futurelove.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--futurelove"
-                      src="../public/img/logo-futurelove.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">電子報設計</p>
-                    <h3 class="works__pic-hover-name">戀戀未來</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">戀戀未來</h3>
-                  <p class="works__text-category">電子報設計</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 浩泰精準 Neocore -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://www.neocore.com.tw/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-haotai.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--neocore"
-                      src="../public/img/logo-neocore.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">食品安全檢測公司</p>
-                    <h3 class="works__pic-hover-name">浩泰精準</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">浩泰精準</h3>
-                  <p class="works__text-category">食品安全檢測公司</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 綠景苑 Green Garden -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--development">
-              <a
-                href="https://blueocean7.zhuliads.com/"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-greengarden.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--greenscenery"
-                      src="../public/img/logo-greenscenery.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">建案網站</p>
-                    <h3 class="works__pic-hover-name">綠景苑</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">綠景苑</h3>
-                  <p class="works__text-category">建案網站</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- Wonders808 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://www.behance.net/gallery/208950575/UI-Design-Wonders808"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-Wonders808.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--wonders808"
-                      src="../public/img/wonders808.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">水晶、精油電商</p>
-                    <h3 class="works__pic-hover-name">Wonders808</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">Wonders808</h3>
-                  <p class="works__text-category">水晶、精油電商</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 池御科技 Chisu Technology -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web">
-              <a
-                href="https://www.behance.net/gallery/202618713/-Chisu-Technology"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-chisu.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--chisu"
-                      src="../public/img/logo-chisu.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">科技開發公司</p>
-                    <h3 class="works__pic-hover-name">池御科技</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">池御科技</h3>
-                  <p class="works__text-category">科技開發公司</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 恩梯科技 NT Technology -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208953679/Banner-Design-Nerd-Technology"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-NT.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--nt"
-                      src="../public/img/logo-NT.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">Banner Design</p>
-                    <h3 class="works__pic-hover-name">恩梯科技</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">恩梯科技</h3>
-                  <p class="works__text-category">Banner Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 雛鷹盃 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208953567/Graphic-Design-"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-Eagle.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-NT.png" alt="" style="width: 110px;"> -->
-                    <p class="works__pic-hover-category">Banner Design</p>
-                    <h3 class="works__pic-hover-name">雛鷹盃</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">雛鷹盃</h3>
-                  <p class="works__text-category">Banner Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 期貨 Futures -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--web works__item-wrap--product">
-              <a
-                href="https://www.behance.net/gallery/209034201/UI-Design-Futures-System"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-futures.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-datung.svg" alt="" style="width: 100px;"> -->
-                    <p class="works__pic-hover-category">交易系統儀表板設計</p>
-                    <h3 class="works__pic-hover-name">期貨系統</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">期貨系統</h3>
-                  <p class="works__text-category">交易系統儀表板設計</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 對牛唱歌 Sing to Cows -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208954445/Banner-Design-"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-singtocow.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-datung.svg" alt="" style="width: 100px;"> -->
-                    <p class="works__pic-hover-category">Banner Design</p>
-                    <h3 class="works__pic-hover-name">對牛唱歌</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">對牛唱歌</h3>
-                  <p class="works__text-category">Banner Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 格雷迪奧 Gladio -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208953929/Banner-Design-GLADIO"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-gladio.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--gladio"
-                      src="../public/img/logo-gladio.png"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">Banner Design</p>
-                    <h3 class="works__pic-hover-name">格雷迪奧</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">格雷迪奧</h3>
-                  <p class="works__text-category">Banner Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- Vivo Class -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208954167/Catalogue-Design-Vivo-Class"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-vivoclass.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-SDB.svg" alt="" style="width: 60px;"> -->
-                    <p class="works__pic-hover-category">Catalogue Design</p>
-                    <h3 class="works__pic-hover-name">Vivo Class</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">Vivo Class</h3>
-                  <p class="works__text-category">Catalogue Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 大統 Datung -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208954255/Catalogue-Design-Datung"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-datung.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <img
-                      class="works__pic-hover-logo works__pic-hover-logo--datung"
-                      src="../public/img/logo-datung.svg"
-                      alt=""
-                    />
-                    <p class="works__pic-hover-category">Catalogue Design</p>
-                    <h3 class="works__pic-hover-name">大統</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">大統</h3>
-                  <p class="works__text-category">Catalogue Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 880 -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208873349/Logo-Design-880-Manufacturing-Matchmaking-Platform"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-880.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-fairsun.svg" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">Logo Design</p>
-                    <h3 class="works__pic-hover-name">880我幫您</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">880我幫您</h3>
-                  <p class="works__text-category">Logo Design</p>
-                </div>
-              </a>
-            </div>
-
-            <!-- 柔道競賽系統 Judo Competition -->
-            <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand">
-              <a
-                href="https://www.behance.net/gallery/208953851/Banner-Design-Judo-Competition"
-                target="_blank"
-                class="works__item"
-              >
-                <div class="works__pic">
-                  <img
-                    class="works__pic-img"
-                    src="../public/img/works-judo.webp"
-                    alt=""
-                  />
-                  <div class="works__pic-mask"></div>
-                  <div class="works__pic-circle"></div>
-                  <div class="works__pic-hover">
-                    <!-- <img class="works__pic-hover-logo" src="../public/img/logo-gladio.png" alt="" style="width: 150px;"> -->
-                    <p class="works__pic-hover-category">Banner Design</p>
-                    <h3 class="works__pic-hover-name">柔道競賽系統</h3>
-                  </div>
-                </div>
-                <div class="works__text">
-                  <h3 class="works__text-name">柔道競賽系統</h3>
-                  <p class="works__text-category">Banner Design</p>
-                </div>
-              </a>
-            </div>
-
+          
           </div>
-        </div>
       </div>
 
       <footer class="footer footer--inner">
@@ -2666,7 +927,9 @@
         </footer>
     </main>
 
-    <div class="sidebtn">
+    <div class="filter-overlay" id="filter-overlay"></div>
+
+        <div class="sidebtn">
       <img
         class="sidebtn__style d-md-none"
         src="../public/img/fixedbtn-style.svg"

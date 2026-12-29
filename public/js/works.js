@@ -13,10 +13,10 @@ function resizeWorks() {
 
   if ($(window).scrollTop() >= worksTabTop) {
     $(".works__tab").addClass("scrolldown");
-    $(".header").addClass("worksscrolldown");
+    $(".header").addClass("worksscrolldown").addClass("header--scroll-hidden");
   } else {
     $(".works__tab").removeClass("scrolldown");
-    $(".header").removeClass("worksscrolldown");
+    $(".header").removeClass("worksscrolldown").removeClass("header--scroll-hidden");
   }
 }
 
@@ -32,8 +32,8 @@ function openDropdown($wrap) {
   $other.removeClass("open");
   $wrap.addClass("open");
   if (isMobile()) {
-    $overlay.addClass("visible");
-    $("body").addClass("filter-open");
+    var btnBottom = $wrap.find(".works__filter-multi-btn")[0].getBoundingClientRect().bottom;
+    $wrap.find(".works__filter-multi-dropdown").css("top", (btnBottom + 6) + "px");
   }
 }
 

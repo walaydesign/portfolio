@@ -1,9 +1,9 @@
 AOS.init({startEvent: 'load'});
 window.addEventListener('load', AOS.refresh);
 
-resize();  
+resize();
 $(window).on("resize scroll",function(){
-    resize();  
+    resize();
 })
 
 function resize() {
