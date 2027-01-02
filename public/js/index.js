@@ -7,33 +7,16 @@ function resizeHome() {
   let aboutTop = $("#about").offset().top - $(".header").height();
   let contactTop = $("#contact").offset().top - $(".header").height();
 
-  // navbar
+  // navbar active state
+  var $navLinks = $(".header__nav a[href^='#']");
   if ($(window).scrollTop() >= serviceTop && $(window).scrollTop() < aboutTop) {
-    $(".gotoelement-service")
-      .addClass("active")
-      .parents("li")
-      .siblings("li")
-      .find(".gotoelement")
-      .removeClass("active");
-  } else if (
-    $(window).scrollTop() >= aboutTop &&
-    $(window).scrollTop() < contactTop
-  ) {
-    $(".gotoelement-about")
-      .addClass("active")
-      .parents("li")
-      .siblings("li")
-      .find(".gotoelement")
-      .removeClass("active");
+    $navLinks.removeClass("active").filter("[href='#service']").addClass("active");
+  } else if ($(window).scrollTop() >= aboutTop && $(window).scrollTop() < contactTop) {
+    $navLinks.removeClass("active").filter("[href='#about']").addClass("active");
   } else if ($(window).scrollTop() >= contactTop) {
-    $(".gotoelement-contact")
-      .addClass("active")
-      .parents("li")
-      .siblings("li")
-      .find(".gotoelement")
-      .removeClass("active");
+    $navLinks.removeClass("active").filter("[href='#contact']").addClass("active");
   } else {
-    $(".gotoelement").removeClass("active");
+    $navLinks.removeClass("active");
   }
 
   let contactBottom = $("#contact").offset().top - $(window).height();
@@ -45,17 +28,18 @@ function resizeHome() {
   }
 }
 
-$(".gotoelement").click(function () {
-  let target = $(this).data("target");
-  let top = $(target).offset().top - 60;
-  $("html, body").animate({ scrollTop: top }, 300);
-  $(this).addClass("active");
+$(".header__nav a[href^='#']").on("click", function (e) {
+  var target = $(this).attr("href");
+  if (target === "#") return;
+  var $section = $(target);
+  if (!$section.length) return;
+  e.preventDefault();
+  var top = $section.offset().top - 80;
+  $("html, body").animate({ scrollTop: top }, 400);
 
   $(".header__menu").removeClass("active");
   $(".header__nav").removeClass("active");
-  if ($(".header").hasClass("navshow")) {
-    $(".header").removeClass("navshow");
-  }
+  $(".header").removeClass("navshow");
 });
 
 var reviewers = document.querySelectorAll(".reviewer");
@@ -65,11 +49,6 @@ if (swiperEl && window.Swiper) {
     loop: true,
     speed: 800,
     autoHeight: true,
-    autoplay: {
-      delay: 6000,
-      disableOnInteraction: false,
-      pauseOnMouseEnter: true,
-    },
     navigation: {
       nextEl: ".swiper-button-next",
       prevEl: ".swiper-button-prev",
@@ -174,3 +153,31 @@ new Waypoint({
   },
   offset: "80%",
 });
+
+// ── Service works tabs: override Bootstrap's roving tabindex ─────────────
+(function () {
+  var $tabBtns = $(".service-works__tab-btn");
+  if (!$tabBtns.length) return;
+
+  function resetTabindex() {
+    $tabBtns.attr("tabindex", "0");
+  }
+
+  // Watch each button: if Bootstrap sets tabindex="-1", reset it immediately
+  var observer = new MutationObserver(function (mutations) {
+    var changed = false;
+    mutations.forEach(function (m) {
+      if (m.attributeName === "tabindex" &&
+          m.target.getAttribute("tabindex") === "-1") {
+        changed = true;
+      }
+    });
+    if (changed) resetTabindex();
+  });
+
+  $tabBtns.each(function () {
+    observer.observe(this, { attributes: true, attributeFilter: ["tabindex"] });
+  });
+
+  $("#serviceWorksTab").on("shown.bs.tab", resetTabindex);
+}());

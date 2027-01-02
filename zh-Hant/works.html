@@ -74,7 +74,7 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <header class="header header--inner d-lg-block d-flex">
-      <a href="./index.html" class="header__logo">
+      <a href="./index.html" class="header__logo" aria-label="Walay Design 首頁">
         <svg
           width="134"
           height="50"
@@ -150,8 +150,12 @@
           <li><a href="./index.html#contact">聯絡我</a></li>
         </ul>
         <div class="header__nav-lang">
-          <div
+          <button
             class="header__nav-lang-active d-flex align-items-center justify-content-center"
+            aria-expanded="false"
+            type="button"
+            aria-haspopup="listbox"
+            aria-label="選擇語言"
           >
             <img
               class="header__nav-lang-globe"
@@ -164,7 +168,7 @@
               src="../public/img/chevron-down.svg"
               alt=""
             />
-          </div>
+          </button>
           <div class="header__nav-lang-list">
             <ul>
               <li><a href="../en/works.html">EN</a></li>
@@ -174,8 +178,12 @@
       </nav>
       <div class="d-flex header__right">
         <div class="header__lang">
-          <div
+          <button
             class="header__lang-active d-flex align-items-center justify-content-center"
+            aria-expanded="false"
+            type="button"
+            aria-haspopup="listbox"
+            aria-label="選擇語言"
           >
             <img
               class="header__lang-globe"
@@ -188,7 +196,7 @@
               src="../public/img/chevron-down.svg"
               alt=""
             />
-          </div>
+          </button>
           <div class="header__lang-list">
             <ul>
               <li><a href="../en/works.html">EN</a></li>
@@ -219,8 +227,8 @@
             <div class="works__filter-group">
               <label class="works__filter-label">類型</label>
               <div class="works__filter-select-wrap works__filter-multi-wrap" id="type-dropdown">
-                <button class="works__filter-multi-btn" type="button" id="filter-type-btn">
-                  <span class="works__filter-multi-text">全部類型</span>
+                <button class="works__filter-multi-btn" type="button" id="filter-type-btn" aria-expanded="false">
+                  <span class="sr-only">類型：</span><span class="works__filter-multi-text">全部類型</span>
                   <img class="works__filter-multi-arrow works__filter-arrow" src="../public/img/chevron-down.svg" alt="" />
                 </button>
                 <div class="works__filter-multi-dropdown" style="width: 320px">
@@ -235,8 +243,8 @@
             <div class="works__filter-group">
               <label class="works__filter-label">產業</label>
               <div class="works__filter-select-wrap works__filter-multi-wrap" id="industry-dropdown">
-                <button class="works__filter-multi-btn" type="button" id="filter-industry-btn">
-                  <span class="works__filter-multi-text">全部產業</span>
+                <button class="works__filter-multi-btn" type="button" id="filter-industry-btn" aria-expanded="false">
+                  <span class="sr-only">產業：</span><span class="works__filter-multi-text">全部產業</span>
                   <img class="works__filter-arrow works__filter-multi-arrow" src="../public/img/chevron-down.svg" alt="" />
                 </button>
                 <div class="works__filter-multi-dropdown">
@@ -270,11 +278,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="social-impact">
               <a href="https://www.behance.net/gallery/242898123/UIUX-Design-App-Design-Carbonwalker" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-carbonwalker.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-carbonwalker.webp" alt="CarbonWalker – 低碳交通獎勵 App" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--carbonwalker" src="../public/img/logo-carbonwalker.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--carbonwalker" src="../public/img/logo-carbonwalker.png" alt="CarbonWalker 標誌" />
                     <h3 class="works__pic-hover-name">CarbonWalker</h3>
                   </div>
                 </div>
@@ -289,11 +297,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="finance">
               <a href="https://www.behance.net/gallery/260079299/UIUX-Design-Insurance-SaaS-Platform" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-insurance.png" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-insurance.png" alt="AI Insurance Platform – AI 個人化保險推薦平台" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--insurance" src="../public/img/logo-insurance.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--insurance" src="../public/img/logo-insurance.svg" alt="AI Insurance Platform 標誌" />
                     <h3 class="works__pic-hover-name">AI Insurance Platform</h3>
                   </div>
                 </div>
@@ -308,11 +316,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="retail">
               <a href="https://jandkglobalfood.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-J&K.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-J&K.webp" alt="J&K Global Food – 英國食品中盤商官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--jk" src="../public/img/logo-JK.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--jk" src="../public/img/logo-JK.png" alt="J&K Global Food 標誌" />
                     <h3 class="works__pic-hover-name">J&K Global Food</h3>
                   </div>
                 </div>
@@ -327,7 +335,7 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="retail">
               <a href="https://www.behance.net/gallery/221139623/Sainsburys-improving-the-omichannel-experience" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-sainsbury.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-sainsbury.webp" alt="Sainsbury's – 健康食品購物體驗優化" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
@@ -345,11 +353,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="social-impact">
               <a href="http://releaseforwomen.org.uk/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-release.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-release.webp" alt="Release for Women – 英國婦女心理健康慈善機構網站" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-release.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-release.png" alt="Release for Women 標誌" />
                     <h3 class="works__pic-hover-name">Release</h3>
                   </div>
                 </div>
@@ -364,11 +372,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="professional-service">
               <a href="https://www.behance.net/gallery/258535847/UIUX-Design-BakeryGo" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-bakerygo-inner.png" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-bakerygo-inner.png" alt="BakeryGo – 麵包師創業 SaaS 平台形象官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-BakeryGo.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-BakeryGo.png" alt="BakeryGo 標誌" />
                     <h3 class="works__pic-hover-name">BakeryGo</h3>
                   </div>
                 </div>
@@ -383,11 +391,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="art">
               <a href="https://www.behance.net/gallery/153045035/UIUX-Design-THE-BRIDGE-ART" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-TBA.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-TBA.webp" alt="The Bridge Art – 藝術家線上分享平台" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--tba" src="../public/img/logo-TBA.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--tba" src="../public/img/logo-TBA.png" alt="The Bridge Art 標誌" />
                     <h3 class="works__pic-hover-name">The Bridge Art</h3>
                   </div>
                 </div>
@@ -402,11 +410,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="professional-service">
               <a href="https://www.behance.net/gallery/244561981/UIUX-Design-Grace-Joys-Portfolio" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-Grace-Joy.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-Grace-Joy.webp" alt="Grace-Joy – 產品經理個人作品集網站" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--grace-joy" src="../public/img/logo-grace.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--grace-joy" src="../public/img/logo-grace.png" alt="Grace-Joy 標誌" />
                     <h3 class="works__pic-hover-name">Grace-Joy</h3>
                   </div>
                 </div>
@@ -421,7 +429,7 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="education">
               <a href="https://www.behance.net/gallery/235282617/Hello-Mandarin-Journey" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-mandarin.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-mandarin.webp" alt="Hello Mandarin Journey – 中文學習平台" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
@@ -439,11 +447,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="social-networking">
               <a href="https://www.behance.net/gallery/208817037/UI-Design-Petstime" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-petstime.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-petstime.webp" alt="Petstime – 寵物飼主交友社群 App" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--petstime" src="../public/img/logo-petstime.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--petstime" src="../public/img/logo-petstime.svg" alt="Petstime 標誌" />
                     <h3 class="works__pic-hover-name">Petstime</h3>
                   </div>
                 </div>
@@ -458,11 +466,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="education">
               <a href="https://afterwork.com.tw/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-afterwork.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-afterwork.webp" alt="Afterwork – 成人英語線上學習平台" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-afterwork.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--afterwork" src="../public/img/logo-afterwork.svg" alt="Afterwork 標誌" />
                     <h3 class="works__pic-hover-name">Afterwork</h3>
                   </div>
                 </div>
@@ -477,11 +485,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform" data-industry="social-networking">
               <a href="https://www.behance.net/gallery/152441813/UIUX-design-vieweave" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-viewweave.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-viewweave.webp" alt="Veiweave – 社群媒體討論交流平台" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--vieweave" src="../public/img/logo-vieweave.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--vieweave" src="../public/img/logo-vieweave.svg" alt="Veiweave 標誌" />
                     <h3 class="works__pic-hover-name">Veiweave</h3>
                   </div>
                 </div>
@@ -496,7 +504,7 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="healthcare">
               <a href="https://www.behance.net/gallery/222051297/UIUX-Design-Lifestyle-Medicine-Dashboard" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-LM.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-LM.webp" alt="Lifestyle Medicine 儀表板 – 病患生活習慣數據視覺化" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
@@ -514,7 +522,7 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="finance">
               <a href="https://www.behance.net/gallery/208870253/UI-Design-Trading-App" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-trade.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-trade.webp" alt="跟單資產 App – 追蹤與交易投資的手機應用程式" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
@@ -532,7 +540,7 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--app" data-industry="travel">
               <a href="https://www.behance.net/gallery/153627963/UIUX-Design-Just-Go-" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-justgo.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-justgo.webp" alt="說走就走 – 旅行規劃 App" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
@@ -550,11 +558,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="fashion">
               <a href="https://www.behance.net/gallery/244610135/UIUX-Design-SF-Studio" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-SF.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-SF.webp" alt="SF Studio – 女性服飾製造商官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--SF" src="../public/img/logo-SF.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--SF" src="../public/img/logo-SF.svg" alt="SF Studio 標誌" />
                     <h3 class="works__pic-hover-name">SF Studio</h3>
                   </div>
                 </div>
@@ -569,11 +577,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--platform works__item-wrap--wordpress" data-industry="retail">
               <a href="https://matsudinghao.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-dinghao.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-dinghao.webp" alt="馬祖依金那 – 馬祖伴手禮電商平台" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--SF" src="../public/img/logo-dinghao.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--SF" src="../public/img/logo-dinghao.png" alt="馬祖依金那 標誌" />
                     <h3 class="works__pic-hover-name">馬祖依金那</h3>
                   </div>
                 </div>
@@ -588,11 +596,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
               <a href="https://www.behance.net/gallery/208599303/UI-Design-KOGI" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-kogi.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-kogi.webp" alt="柯極互動 – 懸浮觸控系統開發商網站" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--kogi" src="../public/img/logo-kogi.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--kogi" src="../public/img/logo-kogi.svg" alt="柯極互動 標誌" />
                     <h3 class="works__pic-hover-name">柯極互動</h3>
                   </div>
                 </div>
@@ -607,11 +615,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
               <a href="https://walaydesign.github.io/soming/index.html" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-soming.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-soming.webp" alt="SOMINGS – 腳踏車製造商企業官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--somings" src="../public/img/logo-SOMINGS.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--somings" src="../public/img/logo-SOMINGS.svg" alt="SOMINGS 標誌" />
                     <h3 class="works__pic-hover-name">SOMINGS</h3>
                   </div>
                 </div>
@@ -626,11 +634,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
               <a href="https://www.behance.net/gallery/208691593/UI-Design-B2B-Wesite" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-parjet.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-parjet.webp" alt="軸承製造商 B2B 企業官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--parjet" src="../public/img/logo-parjet.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--parjet" src="../public/img/logo-parjet.png" alt="軸承製造商標誌" />
                     <h3 class="works__pic-hover-name">B2B網站設計</h3>
                   </div>
                 </div>
@@ -645,11 +653,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="real-estate">
               <a href="https://gallerygarden.zhuliads.com" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-ninecities.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-ninecities.webp" alt="新建案銷售網站" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--ninecity" src="../public/img/logo-ninecity.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--ninecity" src="../public/img/logo-ninecity.svg" alt="建案標誌" />
                     <h3 class="works__pic-hover-name">Real Estate Website</h3>
                   </div>
                 </div>
@@ -664,7 +672,7 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="real-estate">
               <a href="https://yangmu.zhuliads.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-yangmu.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-yangmu.webp" alt="仰沐 – 建案形象官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
@@ -682,11 +690,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="finance">
               <a href="https://walaydesign.github.io/GA/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-GA.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-GA.webp" alt="GA – 金融交易平台著陸頁" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--ga" src="../public/img/logo-GA.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--ga" src="../public/img/logo-GA.svg" alt="GA 標誌" />
                     <h3 class="works__pic-hover-name">GA - Landing Page</h3>
                   </div>
                 </div>
@@ -701,11 +709,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="real-estate">
               <a href="https://chiumyi.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-Quinyi.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-Quinyi.webp" alt="群邑建設 – 建案形象官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--quinyi" src="../public/img/logo-quinyi.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--quinyi" src="../public/img/logo-quinyi.svg" alt="群邑建設 標誌" />
                     <h3 class="works__pic-hover-name">群邑建設</h3>
                   </div>
                 </div>
@@ -720,11 +728,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="finance">
               <a href="https://walaydesign.github.io/yuanmao/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-yuanmao.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-yuanmao.webp" alt="元茂投資理財 – 投資公司企業官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--yuanmao" src="../public/img/logo-yuanmao.svg" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--yuanmao" src="../public/img/logo-yuanmao.svg" alt="元茂投資理財 標誌" />
                     <h3 class="works__pic-hover-name">元茂投資理財</h3>
                   </div>
                 </div>
@@ -739,11 +747,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand" data-industry="industrial-technology">
               <a href="https://www.behance.net/gallery/208790475/UI-Design-B2B-Website" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/works-yacenter.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/works-yacenter.webp" alt="亞生特 – 電線製造商 B2B 企業官網" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--yacenter" src="../public/img/logo-yecenter.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--yacenter" src="../public/img/logo-yecenter.png" alt="亞生特標誌" />
                     <h3 class="works__pic-hover-name">B2B網站設計</h3>
                   </div>
                 </div>
@@ -758,11 +766,11 @@
             <div class="col-xl-4 col-sm-6 works__item-wrap works__item-wrap--brand works__item-wrap--wordpress" data-industry="healthcare">
               <a href="https://onthewayheal.com/" target="_blank" class="works__item">
                 <div class="works__pic">
-                  <img class="works__pic-img" src="../public/img/work-on-the-way.webp" alt="" />
+                  <img class="works__pic-img" src="../public/img/work-on-the-way.webp" alt="在路上心理諮商所 – 心理諮商所官方網站" />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
                   <div class="works__pic-hover">
-                    <img class="works__pic-hover-logo works__pic-hover-logo--ontheway" src="../public/img/logo-ontheway.png" alt="" />
+                    <img class="works__pic-hover-logo works__pic-hover-logo--ontheway" src="../public/img/logo-ontheway.png" alt="在路上心理諮商所標誌" />
                     <h3 class="works__pic-hover-name">在路上心理諮商所</h3>
                   </div>
                 </div>
@@ -773,8 +781,9 @@
               </a>
             </div>
 
-          
+
           </div>
+          <div role="status" aria-live="polite" aria-atomic="true" id="filter-status" class="sr-only"></div>
           </div>
       </div>
 
@@ -803,7 +812,7 @@
             <div
               class="d-flex align-items-center justify-content-md-end footer__link"
             >
-              <a href="https://line.me/ti/p/D9005fCHo7" target="_blank">
+              <a href="https://line.me/ti/p/D9005fCHo7" target="_blank" aria-label="Line">
                 <svg
                   width="19"
                   height="19"
@@ -824,7 +833,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="mailto:yl301114@gmail.com" target="_blank">
+              <a href="mailto:yl301114@gmail.com" target="_blank" aria-label="電子郵件">
                 <svg
                   width="19"
                   height="19"
@@ -849,7 +858,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://wa.link/6eghzp" target="_blank">
+              <a href="https://wa.link/6eghzp" target="_blank" aria-label="WhatsApp">
                 <svg
                   width="19"
                   height="19"
@@ -870,7 +879,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://www.instagram.com/walay_design/" target="_blank">
+              <a href="https://www.instagram.com/walay_design/" target="_blank" aria-label="Instagram">
                 <svg
                   width="19"
                   height="19"
@@ -899,7 +908,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://medium.com/@yl301114" target="_blank">
+              <a href="https://medium.com/@yl301114" target="_blank" aria-label="Medium">
                 <svg
                   width="19"
                   height="19"
@@ -930,13 +939,13 @@
 
     <div class="filter-overlay" id="filter-overlay"></div>
 
-        <div class="sidebtn">
+    <div class="sidebtn">
       <img
         class="sidebtn__style d-md-none"
         src="../public/img/fixedbtn-style.svg"
         alt=""
       />
-      <a href="mailto:yl301114@gmail.com" target="_blank" class="sidebtn__item">
+      <a href="mailto:yl301114@gmail.com" target="_blank" class="sidebtn__item" aria-label="Email">
         <svg
           width="40"
           height="38"
@@ -951,7 +960,7 @@
         </svg>
         <img class="sidebtn__icon" src="../public/img/email.svg" alt="" />
       </a>
-      <a href="https://wa.link/6eghzp" target="_blank" class="sidebtn__item">
+      <a href="https://wa.link/6eghzp" target="_blank" class="sidebtn__item" aria-label="WhatsApp">
         <svg
           width="40"
           height="38"
@@ -970,6 +979,7 @@
         href="https://line.me/ti/p/D9005fCHo7"
         target="_blank"
         class="sidebtn__item"
+        aria-label="Line"
       >
         <svg
           width="40"
@@ -985,7 +995,7 @@
         </svg>
         <img class="sidebtn__icon" src="../public/img/line.svg" alt="" />
       </a>
-      <div class="sidebtn__item sidebtn__item--btn-top">
+      <a href="#" class="sidebtn__item sidebtn__item--btn-top">
         <svg
           width="40"
           height="38"
@@ -998,9 +1008,9 @@
             fill="#1E969C"
           />
         </svg>
-        <span>TOP</span>
+        <img class="sidebtn__icon" src="../public/img/point.svg" alt="" />
         <img class="sidebtn__top" src="../public/img/top-eyes.svg" alt="" />
-      </div>
+      </a>
     </div>
 
     <script src="../public/js/jquery/jquery.min.js"></script>

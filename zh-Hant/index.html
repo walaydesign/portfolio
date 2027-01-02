@@ -73,7 +73,7 @@
     ></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <header class="header header--home d-lg-block d-flex">
-      <a href="./index.html" class="header__logo">
+      <a href="./index.html" class="header__logo" aria-label="Walay Design 首頁">
         <svg
           width="134"
           height="50"
@@ -138,27 +138,25 @@
       <nav class="header__nav d-lg-flex align-items-center">
         <ul class="d-lg-flex align-items-center">
           <li>
-            <a class="gotoelement gotoelement-service" data-target="#service"
-              >服務</a
-            >
+            <a href="#service">服務</a>
           </li>
           <li>
             <a href="./works.html">作品</a>
           </li>
           <li>
-            <a class="gotoelement gotoelement-about" data-target="#about"
-              >關於我</a
-            >
+            <a href="#about">關於我</a>
           </li>
           <li>
-            <a class="gotoelement gotoelement-contact" data-target="#contact"
-              >聯絡我</a
-            >
+            <a href="#contact">聯絡我</a>
           </li>
         </ul>
         <div class="header__nav-lang">
-          <div
+          <button
             class="header__nav-lang-active d-flex align-items-center justify-content-center"
+            aria-expanded="false"
+            type="button"
+            aria-haspopup="listbox"
+            aria-label="選擇語言"
           >
             <img
               class="header__nav-lang-globe"
@@ -171,7 +169,7 @@
               src="../public/img/chevron-down.svg"
               alt=""
             />
-          </div>
+          </button>
           <div class="header__nav-lang-list">
             <ul>
               <li><a href="../en/index.html">EN</a></li>
@@ -181,8 +179,12 @@
       </nav>
       <div class="d-flex header__right">
         <div class="header__lang">
-          <div
+          <button
             class="header__lang-active d-flex align-items-center justify-content-center"
+            aria-expanded="false"
+            type="button"
+            aria-haspopup="listbox"
+            aria-label="選擇語言"
           >
             <img
               class="header__lang-globe"
@@ -195,7 +197,7 @@
               src="../public/img/chevron-down.svg"
               alt=""
             />
-          </div>
+          </button>
           <div class="header__lang-list">
             <ul>
               <li><a href="../en/index.html">EN</a></li>
@@ -314,6 +316,7 @@
                 role="tab"
                 aria-controls="sw-app"
                 aria-selected="true"
+                tabindex="0"
               >
                 <div class="service__item service__item--app">
                   <div class="service__pic">
@@ -389,6 +392,7 @@
                 role="tab"
                 aria-controls="sw-platform"
                 aria-selected="false"
+                tabindex="0"
               >
                 <div class="service__item service__item--platform">
                   <div class="service__pic">
@@ -479,6 +483,7 @@
                 role="tab"
                 aria-controls="sw-branded"
                 aria-selected="false"
+                tabindex="0"
               >
                 <div class="service__item service__item--branded">
                   <div class="service__pic">
@@ -561,6 +566,7 @@
                 role="tab"
                 aria-controls="sw-wordpress"
                 aria-selected="false"
+                tabindex="0"
               >
                 <div class="service__item service__item--wordpress">
                   <div class="service__pic">
@@ -639,7 +645,7 @@
                     <div class="service-works__mockup-wrap">
                       <img
                         src="../public/img/work-bakeryGo.png"
-                        alt="BakeryGo"
+                        alt="BakeryGo 形象網站設計截圖"
                         class="service-works__mockup-img"
                       />
                     </div>
@@ -750,7 +756,7 @@
                     <div class="service-works__mockup-wrap">
                       <img
                         src="../public/img/work-insurance-home.png"
-                        alt=""
+                        alt="AI Insurance Platform 平台設計截圖"
                         class="service-works__mockup-img"
                       />
                     </div>
@@ -857,7 +863,7 @@
                     <div class="service-works__mockup-wrap">
                       <img
                         src="../public/img/work-Carbonwalker.png"
-                        alt="CarbonWalker"
+                        alt="CarbonWalker App 設計截圖"
                         class="service-works__mockup-img"
                       />
                     </div>
@@ -964,7 +970,7 @@
                     <div class="service-works__mockup-wrap">
                       <img
                         src="../public/img/work-Release.png"
-                        alt="Release"
+                        alt="Release for Women 網站設計截圖"
                         class="service-works__mockup-img"
                       />
                     </div>
@@ -1070,12 +1076,12 @@
             <img
               class="about__pic-img about__pic-img--pc"
               src="../public/img/about.png"
-              alt=""
+              alt="Zoey Lin，UX/UI 設計師"
             />
             <img
               class="about__pic-img about__pic-img--m"
               src="../public/img/about-m.png"
-              alt=""
+              alt="Zoey Lin，UX/UI 設計師"
             />
             <div class="about__pic-text">
               <h3>Zoey Lin</h3>
@@ -1085,6 +1091,7 @@
                   href="https://www.behance.net/yl301114003e"
                   target="_blank"
                   class="about__link--behance"
+                  aria-label="Behance"
                 >
                   <svg
                     width="15"
@@ -1126,6 +1133,7 @@
                   href="https://www.linkedin.com/in/you-zhen-lin-zoey30/"
                   target="_blank"
                   class="about__link--linkedin"
+                  aria-label="LinkedIn"
                 >
                   <svg
                     width="15"
@@ -1174,36 +1182,6 @@
             <div class="col-md-8" data-aos="fade-left" data-aos-duration="800">
               <div class="testimonials__content">
                 <div class="testimonials__inner">
-                  <div
-                    class="testimonials__rating-stars mb-2"
-                    aria-label="5 out of 5"
-                  >
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <path
-                        d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.9l-5.8 3.05 1.1-6.47L2.6 9.9l6.5-.95L12 2.5Z"
-                      />
-                    </svg>
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <path
-                        d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.9l-5.8 3.05 1.1-6.47L2.6 9.9l6.5-.95L12 2.5Z"
-                      />
-                    </svg>
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <path
-                        d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.9l-5.8 3.05 1.1-6.47L2.6 9.9l6.5-.95L12 2.5Z"
-                      />
-                    </svg>
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <path
-                        d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.9l-5.8 3.05 1.1-6.47L2.6 9.9l6.5-.95L12 2.5Z"
-                      />
-                    </svg>
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <path
-                        d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.9l-5.8 3.05 1.1-6.47L2.6 9.9l6.5-.95L12 2.5Z"
-                      />
-                    </svg>
-                  </div>
                   <div class="testimonials__quote-text-wrap">
                     <p class="testimonials__quote-text">
                       不得不說，真心覺得 Zoey 設計師 超厲害！<br />
@@ -1216,7 +1194,7 @@
                   <img
                     class="reviewer__avatar"
                     src="../public/img/avatar-1.png"
-                    alt=""
+                    alt="Abby，產品經理"
                   />
                   <span class="reviewer__info"
                     ><span class="reviewer__name">Abby</span
@@ -1243,7 +1221,7 @@
                   target="_blank"
                 >
                   <div class="article-card__thumbnail">
-                    <img src="../public/img/article-thumb-1.webp" alt="" /><span
+                    <img src="../public/img/article-thumb-1.webp" alt="文章縮圖：MVP 成功的關鍵取捨" /><span
                       class="article-card__tag"
                       >UX</span
                     >
@@ -1263,7 +1241,7 @@
                   target="_blank"
                 >
                   <div class="article-card__thumbnail">
-                    <img src="../public/img/article-thumb-2.png" alt="" /><span
+                    <img src="../public/img/article-thumb-2.png" alt="文章縮圖：如何快速設計出漂亮的 UI" /><span
                       class="article-card__tag"
                       >UI設計</span
                     >
@@ -1284,7 +1262,7 @@
                   target="_blank"
                 >
                   <div class="article-card__thumbnail">
-                    <img src="../public/img/article-thumb-3.webp" alt="" /><span
+                    <img src="../public/img/article-thumb-3.webp" alt="文章縮圖：從台灣機械系到英國自由設計師的旅程" /><span
                       class="article-card__tag"
                       >My Journey</span
                     >
@@ -1305,86 +1283,11 @@
 
       <section class="section contact" id="contact">
         <h2 class="title title--contact">聯絡我</h2>
-        <!-- <form
-          id="contact-form"
-          class="contact__form"
-          data-aos="fade-up"
-          data-aos-duration="500"
-        >
-          <div class="row">
-            <div class="col-md-6">
-              <div class="contact__form-item">
-                <label for="">姓名*</label>
-                <input
-                  type="text"
-                  class="contact__form-input"
-                  id="name"
-                  name="name"
-                  required
-                />
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="contact__form-item">
-                <label for="">電子郵件*</label>
-                <input
-                  type="email"
-                  class="contact__form-input"
-                  id="email"
-                  name="email"
-                  required
-                />
-              </div>
-            </div>
-            <div class="col-12">
-              <div class="contact__form-item">
-                <label for="">主旨</label>
-                <input
-                  type="text"
-                  class="contact__form-input"
-                  id="title"
-                  name="title"
-                />
-              </div>
-            </div>
-            <div class="col-12">
-              <div class="contact__form-item">
-                <label for="">內容*</label>
-                <textarea
-                  class="contact__form-input"
-                  id="content"
-                  name="content"
-                  required
-                ></textarea>
-              </div>
-            </div>
-          </div>
-          <button>
-            <span>傳送</span>
-            <svg
-              width="25"
-              height="25"
-              viewBox="0 0 25 25"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                fill-rule="evenodd"
-                clip-rule="evenodd"
-                d="M8.17738 4.49046L18.8451 9.29091C19.6093 9.63475 20.2474 9.9219 20.7214 10.1887C21.1827 10.4482 21.6916 10.7938 21.9644 11.3455C22.324 12.073 22.324 12.9265 21.9644 13.654C21.6916 14.2057 21.1827 14.5513 20.7214 14.8109C20.2474 15.0776 19.6093 15.3648 18.8451 15.7087L8.19564 20.5009C7.41187 20.8536 6.75916 21.1473 6.23496 21.329C5.72729 21.5048 5.12037 21.6604 4.51947 21.4927C3.7305 21.2726 3.09112 20.694 2.79341 19.931C2.56667 19.3497 2.66105 18.7303 2.78548 18.2076C2.91395 17.6679 3.14118 16.9893 3.41402 16.1743L4.47684 12.9996C4.58756 12.6688 4.59506 12.6323 4.59859 12.6053C4.60197 12.5795 4.6034 12.5535 4.60288 12.5274C4.6025 12.5088 4.60114 12.4902 4.59876 12.4717C4.5953 12.4447 4.5879 12.4082 4.47802 12.0772L3.39306 8.80839C3.12317 7.99528 2.89832 7.31791 2.77159 6.77924C2.64876 6.25721 2.55633 5.63897 2.78374 5.05915C3.08247 4.29746 3.7218 3.72046 4.51002 3.50113C5.11005 3.33418 5.71562 3.4893 6.22236 3.66484C6.74525 3.84597 7.39611 4.13887 8.17738 4.49046ZM6.49249 13.5415H11.9792C12.5545 13.5415 13.0208 13.0751 13.0208 12.4998C13.0208 11.9245 12.5545 11.4581 11.9792 11.4581H6.46767C6.46353 11.4458 6.45941 11.4334 6.45529 11.421L5.38639 8.20049C5.09631 7.32653 4.90225 6.73864 4.79954 6.30209C4.71615 5.94764 4.72792 5.82199 4.72873 5.80635C4.78871 5.66516 4.90795 5.55754 5.05454 5.51231C5.07018 5.5131 5.19637 5.51423 5.54045 5.63342C5.9642 5.7802 6.52919 6.03333 7.36892 6.41121L17.9438 11.1699C18.7664 11.54 19.3174 11.7891 19.6996 12.0042C20.0093 12.1785 20.0919 12.27 20.1026 12.2812C20.1668 12.4198 20.1668 12.5797 20.1027 12.7184C20.0919 12.7295 20.0093 12.8211 19.6996 12.9953C19.3174 13.2104 18.7664 13.4595 17.9438 13.8296L7.38714 18.5801C6.54492 18.9592 5.97804 19.2131 5.55294 19.3604C5.20771 19.48 5.0811 19.4812 5.06541 19.482C4.91877 19.4366 4.7996 19.3288 4.7398 19.1873C4.73904 19.1717 4.72756 19.0455 4.81218 18.6901C4.91637 18.2524 5.1126 17.6631 5.40578 16.7873L6.45241 13.661C6.45859 13.6424 6.46479 13.624 6.471 13.6055C6.47817 13.5842 6.48535 13.5628 6.49249 13.5415Z"
-                fill="#AF7400"
-              />
-            </svg>
-          </button>
-        </form> -->
-
         <form
           id="contact-form"
           class="contact__form"
           data-aos="fade-up"
           data-aos-duration="500"
-          action="https://formsubmit.co/ajax/ee1d5aeed57736b1f27be5453508aa96"
-          method="POST"
         >
           <div class="row">
             <div class="col-md-6">
@@ -1434,16 +1337,6 @@
               </div>
             </div>
           </div>
-          <!-- FormSubmit options -->
-          <input type="hidden" name="_subject" value="Walay Design Enquiry" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="true" />
-          <input
-            type="hidden"
-            name="_url"
-            value="https://walaydesign.com/zh-Hant/"
-          />
-          <input type="hidden" name="_cc" value="walayydesign@gmail.com" />
           <button>
             <span>傳送</span>
             <svg
@@ -1488,7 +1381,7 @@
             <div
               class="d-flex align-items-center justify-content-md-end footer__link"
             >
-              <a href="https://line.me/ti/p/D9005fCHo7" target="_blank">
+              <a href="https://line.me/ti/p/D9005fCHo7" target="_blank" aria-label="Line">
                 <svg
                   width="19"
                   height="19"
@@ -1509,7 +1402,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="mailto:yl301114@gmail.com" target="_blank">
+              <a href="mailto:yl301114@gmail.com" target="_blank" aria-label="電子郵件">
                 <svg
                   width="19"
                   height="19"
@@ -1534,7 +1427,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://wa.link/6eghzp" target="_blank">
+              <a href="https://wa.link/6eghzp" target="_blank" aria-label="WhatsApp">
                 <svg
                   width="19"
                   height="19"
@@ -1555,7 +1448,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://www.instagram.com/walay_design/" target="_blank">
+              <a href="https://www.instagram.com/walay_design/" target="_blank" aria-label="Instagram">
                 <svg
                   width="19"
                   height="19"
@@ -1584,7 +1477,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://medium.com/@yl301114" target="_blank">
+              <a href="https://medium.com/@yl301114" target="_blank" aria-label="Medium">
                 <svg
                   width="19"
                   height="19"
@@ -1620,7 +1513,7 @@
         src="../public/img/fixedbtn-style.svg"
         alt=""
       />
-      <a href="mailto:yl301114@gmail.com" target="_blank" class="sidebtn__item">
+      <a href="mailto:yl301114@gmail.com" target="_blank" class="sidebtn__item" aria-label="Email">
         <svg
           width="40"
           height="38"
@@ -1635,7 +1528,7 @@
         </svg>
         <img class="sidebtn__icon" src="../public/img/email.svg" alt="" />
       </a>
-      <a href="https://wa.link/6eghzp" target="_blank" class="sidebtn__item">
+      <a href="https://wa.link/6eghzp" target="_blank" class="sidebtn__item" aria-label="WhatsApp">
         <svg
           width="40"
           height="38"
@@ -1654,6 +1547,7 @@
         href="https://line.me/ti/p/D9005fCHo7"
         target="_blank"
         class="sidebtn__item"
+        aria-label="Line"
       >
         <svg
           width="40"
@@ -1669,7 +1563,7 @@
         </svg>
         <img class="sidebtn__icon" src="../public/img/line.svg" alt="" />
       </a>
-      <div class="sidebtn__item sidebtn__item--btn-top">
+      <a href="#" class="sidebtn__item sidebtn__item--btn-top">
         <svg
           width="40"
           height="38"
@@ -1682,21 +1576,21 @@
             fill="#1E969C"
           />
         </svg>
-        <span>TOP</span>
+        <img class="sidebtn__icon" src="../public/img/point.svg" alt="" />
         <img class="sidebtn__top" src="../public/img/top-eyes.svg" alt="" />
-      </div>
+      </a>
     </div>
 
     <script src="../public/js/jquery/jquery.min.js"></script>
     <script src="../public/js/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="../public/js/aos/aos.js"></script>
-    <!-- <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
     <script src="../public/js/count/noframework.waypoints.min.js"></script>
     <script src="../public/js/count/countUp.umd.js"></script>
     <script src="../public/js/swiper/swiper-bundle.min.js"></script>
     <script src="../public/js/common.js"></script>
     <script src="../public/js/index.js"></script>
-    <!-- <script>
+    <script>
       (function () {
         emailjs.init("3j4kNvskrhLw3SIso");
       })();
@@ -1716,45 +1610,8 @@
             },
           );
         });
-    </script> -->
-
-    <script>
-      const form = document.querySelector("#contact-form");
-
-      form.addEventListener("submit", async function (e) {
-        e.preventDefault();
-
-        const button = form.querySelector("button");
-        const buttonText = button.querySelector("span");
-
-        buttonText.textContent = "傳送中...";
-        button.disabled = true;
-
-        try {
-          const response = await fetch(form.action, {
-            method: "POST",
-            body: new FormData(form),
-            headers: {
-              Accept: "application/json",
-            },
-          });
-
-          if (response.ok) {
-            alert("感謝您的來信，我們將盡快與您聯繫！");
-            form.reset();
-            buttonText.textContent = "傳送";
-          } else {
-            alert("傳送失敗，請稍後再試。");
-            buttonText.textContent = "傳送";
-          }
-        } catch (error) {
-          console.error(error);
-          alert("傳送失敗，請稍後再試。");
-          buttonText.textContent = "傳送";
-        } finally {
-          button.disabled = false;
-        }
-      });
     </script>
+
+
   </body>
 </html>

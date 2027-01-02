@@ -76,7 +76,7 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <header class="header header--inner d-lg-block d-flex">
-      <a href="./index.html" class="header__logo">
+      <a href="./index.html" class="header__logo" aria-label="Walay Design Home">
         <svg
           width="134"
           height="50"
@@ -152,8 +152,12 @@
           <li><a href="./index.html#contact">CONTACT ME</a></li>
         </ul>
         <div class="header__nav-lang">
-          <div
+          <button
             class="header__nav-lang-active d-flex align-items-center justify-content-center"
+            aria-expanded="false"
+            type="button"
+            aria-haspopup="listbox"
+            aria-label="Select language"
           >
             <img
               class="header__nav-lang-globe"
@@ -166,7 +170,7 @@
               src="../public/img/chevron-down.svg"
               alt=""
             />
-          </div>
+          </button>
           <div class="header__nav-lang-list">
             <ul>
               <li><a href="../zh-Hant/works.html">繁體中文</a></li>
@@ -176,8 +180,12 @@
       </nav>
       <div class="d-flex header__right">
         <div class="header__lang">
-          <div
+          <button
             class="header__lang-active d-flex align-items-center justify-content-center"
+            aria-expanded="false"
+            type="button"
+            aria-haspopup="listbox"
+            aria-label="Select language"
           >
             <img
               class="header__lang-globe"
@@ -190,7 +198,7 @@
               src="../public/img/chevron-down.svg"
               alt=""
             />
-          </div>
+          </button>
           <div class="header__lang-list">
             <ul>
               <li><a href="../zh-Hant/works.html">繁體中文</a></li>
@@ -221,8 +229,8 @@
             <div class="works__filter-group">
               <label class="works__filter-label">Type</label>
               <div class="works__filter-select-wrap works__filter-multi-wrap" id="type-dropdown">
-                <button class="works__filter-multi-btn" type="button" id="filter-type-btn">
-                  <span class="works__filter-multi-text">All Types</span>
+                <button class="works__filter-multi-btn" type="button" id="filter-type-btn" aria-expanded="false">
+                  <span class="sr-only">Type: </span><span class="works__filter-multi-text">All Types</span>
                   <img class="works__filter-multi-arrow works__filter-arrow" src="../public/img/chevron-down.svg" alt="" />
                 </button>
                 <div class="works__filter-multi-dropdown" style="width: 320px">
@@ -237,8 +245,8 @@
             <div class="works__filter-group">
               <label class="works__filter-label">Industry</label>
               <div class="works__filter-select-wrap works__filter-multi-wrap" id="industry-dropdown">
-                <button class="works__filter-multi-btn" type="button" id="filter-industry-btn">
-                  <span class="works__filter-multi-text">All Industries</span>
+                <button class="works__filter-multi-btn" type="button" id="filter-industry-btn" aria-expanded="false">
+                  <span class="sr-only">Industry: </span><span class="works__filter-multi-text">All Industries</span>
                   <img class="works__filter-arrow works__filter-multi-arrow" src="../public/img/chevron-down.svg" alt="" />
                 </button>
                 <div class="works__filter-multi-dropdown">
@@ -280,7 +288,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-carbonwalker.webp"
-                    alt=""
+                    alt="CarbonWalker – carbon footprint tracking app"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -288,7 +296,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--carbonwalker"
                       src="../public/img/logo-carbonwalker.png"
-                      alt=""
+                      alt="CarbonWalker logo"
                     />
                     <h3 class="works__pic-hover-name">CarbonWalker</h3>
                   </div>
@@ -311,7 +319,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-insurance.png"
-                    alt=""
+                    alt="AI Insurance Platform – AI-powered personalised insurance recommendations"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -319,7 +327,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--insurance"
                       src="../public/img/logo-insurance.svg"
-                      alt=""
+                      alt="AI Insurance Platform logo"
                     />
                     <h3 class="works__pic-hover-name">AI Insurance Platform</h3>
                   </div>
@@ -342,7 +350,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-technician.png"
-                    alt=""
+                    alt="Technician Management Platform – internal tool for managing tasks and orders"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -374,7 +382,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-uCare.png"
-                    alt=""
+                    alt="Care Recording App – digital care recording for adult day-care staff"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -409,7 +417,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-J&K.webp"
-                    alt=""
+                    alt="J&K Global Food – product website for a UK food distributor"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -417,7 +425,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--jk"
                       src="../public/img/logo-JK.png"
-                      alt=""
+                      alt="J&K Global Food logo"
                     />
                     <h3 class="works__pic-hover-name">J&K Global Food</h3>
                   </div>
@@ -442,7 +450,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-sainsbury.webp"
-                    alt=""
+                    alt="Sainsbury's – healthier food discovery experience redesign"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -470,7 +478,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-release.webp"
-                    alt=""
+                    alt="Release for Women – charity website for women's mental health"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -478,7 +486,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--afterwork"
                       src="../public/img/logo-release.png"
-                      alt=""
+                      alt="Release for Women logo"
                     />
                     <h3 class="works__pic-hover-name">Release</h3>
                   </div>
@@ -503,7 +511,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-bakerygo-inner.png"
-                    alt=""
+                    alt="BakeryGo – marketing website for bakery management software"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -511,7 +519,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--afterwork"
                       src="../public/img/logo-BakeryGo.png"
-                      alt=""
+                      alt="BakeryGo logo"
                     />
                     <h3 class="works__pic-hover-name">BakeryGo</h3>
                   </div>
@@ -536,7 +544,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-loan.png"
-                    alt=""
+                    alt="Loan Management System – loan application and status tracking platform"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -568,7 +576,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-TBA.webp"
-                    alt=""
+                    alt="The Bridge Art – online platform for artists to share their work"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -576,7 +584,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--tba"
                       src="../public/img/logo-TBA.png"
-                      alt=""
+                      alt="The Bridge Art logo"
                     />
                     <h3 class="works__pic-hover-name">The Bridge Art</h3>
                   </div>
@@ -602,7 +610,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-Grace-Joy.webp"
-                    alt=""
+                    alt="Grace-Joy – personal portfolio website for a product manager"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -610,7 +618,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--grace-joy"
                       src="../public/img/logo-grace.png"
-                      alt=""
+                      alt="Grace-Joy logo"
                     />
                     <h3 class="works__pic-hover-name">Grace-Joy</h3>
                   </div>
@@ -633,7 +641,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-petstime.webp"
-                    alt=""
+                    alt="Petstime – social app connecting pet owners through their pets"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -641,7 +649,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--petstime"
                       src="../public/img/logo-petstime.svg"
-                      alt=""
+                      alt="Petstime logo"
                     />
                     <h3 class="works__pic-hover-name">Petstime</h3>
                   </div>
@@ -664,7 +672,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-afterwork.webp"
-                    alt=""
+                    alt="Afterwork – English learning platform for adults"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -672,7 +680,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--afterwork"
                       src="../public/img/logo-afterwork.svg"
-                      alt=""
+                      alt="Afterwork logo"
                     />
                     <h3 class="works__pic-hover-name">Afterwork</h3>
                   </div>
@@ -697,7 +705,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-viewweave.webp"
-                    alt=""
+                    alt="Veiweave – platform for sharing and discussing ideas"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -705,7 +713,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--vieweave"
                       src="../public/img/logo-vieweave.svg"
-                      alt=""
+                      alt="Veiweave logo"
                     />
                     <h3 class="works__pic-hover-name">Veiweave</h3>
                   </div>
@@ -731,7 +739,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-LM.webp"
-                    alt=""
+                    alt="Lifestyle Medicine Dashboard – patient lifestyle data visualisation"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -759,7 +767,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-trade.webp"
-                    alt=""
+                    alt="Trading App – mobile app for tracking and trading investments"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -785,7 +793,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-justgo.webp"
-                    alt=""
+                    alt="Just Go – travel planning app"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -814,7 +822,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-SF.webp"
-                    alt=""
+                    alt="SF Studio – website for a womenswear manufacturer"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -822,7 +830,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--SF"
                       src="../public/img/logo-SF.svg"
-                      alt=""
+                      alt="SF Studio logo"
                     />
                     <h3 class="works__pic-hover-name">SF Studio</h3>
                   </div>
@@ -845,7 +853,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-soming.webp"
-                    alt=""
+                    alt="SOMINGS – corporate website for a bicycle manufacturer"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -853,7 +861,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--somings"
                       src="../public/img/logo-SOMINGS.svg"
-                      alt=""
+                      alt="SOMINGS logo"
                     />
                     <h3 class="works__pic-hover-name">SOMINGS</h3>
                   </div>
@@ -879,7 +887,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-parjet.webp"
-                    alt=""
+                    alt="B2B website for a bearing manufacturer"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -887,7 +895,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--parjet"
                       src="../public/img/logo-parjet.png"
-                      alt=""
+                      alt="B2B website logo"
                     />
                     <h3 class="works__pic-hover-name">B2B Website Design</h3>
                   </div>
@@ -910,7 +918,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-ninecities.webp"
-                    alt=""
+                    alt="Real Estate website – sales site for a new residential development"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -918,7 +926,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--ninecity"
                       src="../public/img/logo-ninecity.svg"
-                      alt=""
+                      alt="Real estate project logo"
                     />
                     <h3 class="works__pic-hover-name">Real Estate Website</h3>
                   </div>
@@ -944,7 +952,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/works-yuanmao.webp"
-                    alt=""
+                    alt="Yuanmao Investment – corporate website for an investment company"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -952,7 +960,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--yuanmao"
                       src="../public/img/logo-yuanmao.svg"
-                      alt=""
+                      alt="Yuanmao Investment logo"
                     />
                     <h3 class="works__pic-hover-name">Yuanmao Investment</h3>
                   </div>
@@ -975,7 +983,7 @@
                   <img
                     class="works__pic-img"
                     src="../public/img/work-on-the-way.webp"
-                    alt=""
+                    alt="On The Way Heal – therapy clinic website"
                   />
                   <div class="works__pic-mask"></div>
                   <div class="works__pic-circle"></div>
@@ -983,7 +991,7 @@
                     <img
                       class="works__pic-hover-logo works__pic-hover-logo--ontheway"
                       src="../public/img/logo-ontheway.png"
-                      alt=""
+                      alt="On The Way Heal logo"
                     />
                     <h3 class="works__pic-hover-name">On The Way Heal</h3>
                   </div>
@@ -996,6 +1004,7 @@
             </div>
 
           </div>
+          <div role="status" aria-live="polite" aria-atomic="true" id="filter-status" class="sr-only"></div>
           <div class="works__empty" id="works-empty">
             <div class="works__empty-inner">
               <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1035,7 +1044,7 @@
             <div
               class="d-flex align-items-center justify-content-md-end footer__link"
             >
-              <a href="https://line.me/ti/p/D9005fCHo7" target="_blank">
+              <a href="https://line.me/ti/p/D9005fCHo7" target="_blank" aria-label="Line">
                 <svg
                   width="19"
                   height="19"
@@ -1056,7 +1065,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="mailto:yl301114@gmail.com" target="_blank">
+              <a href="mailto:yl301114@gmail.com" target="_blank" aria-label="Email">
                 <svg
                   width="19"
                   height="19"
@@ -1081,7 +1090,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://wa.link/6eghzp" target="_blank">
+              <a href="https://wa.link/6eghzp" target="_blank" aria-label="WhatsApp">
                 <svg
                   width="19"
                   height="19"
@@ -1102,7 +1111,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://www.instagram.com/walay_design/" target="_blank">
+              <a href="https://www.instagram.com/walay_design/" target="_blank" aria-label="Instagram">
                 <svg
                   width="19"
                   height="19"
@@ -1131,7 +1140,7 @@
                   </defs>
                 </svg>
               </a>
-              <a href="https://medium.com/@yl301114" target="_blank">
+              <a href="https://medium.com/@yl301114" target="_blank" aria-label="Medium">
                 <svg
                   width="19"
                   height="19"
@@ -1167,7 +1176,7 @@
         src="../public/img/fixedbtn-style.svg"
         alt=""
       />
-      <a href="mailto:yl301114@gmail.com" target="_blank" class="sidebtn__item">
+      <a href="mailto:yl301114@gmail.com" target="_blank" class="sidebtn__item" aria-label="Email">
         <svg
           width="40"
           height="38"
@@ -1182,7 +1191,7 @@
         </svg>
         <img class="sidebtn__icon" src="../public/img/email.svg" alt="" />
       </a>
-      <a href="https://wa.link/6eghzp" target="_blank" class="sidebtn__item">
+      <a href="https://wa.link/6eghzp" target="_blank" class="sidebtn__item" aria-label="WhatsApp">
         <svg
           width="40"
           height="38"
@@ -1201,6 +1210,7 @@
         href="https://line.me/ti/p/D9005fCHo7"
         target="_blank"
         class="sidebtn__item"
+        aria-label="Line"
       >
         <svg
           width="40"
@@ -1216,7 +1226,7 @@
         </svg>
         <img class="sidebtn__icon" src="../public/img/line.svg" alt="" />
       </a>
-      <div class="sidebtn__item sidebtn__item--btn-top">
+      <a href="#" class="sidebtn__item sidebtn__item--btn-top">
         <svg
           width="40"
           height="38"
@@ -1229,9 +1239,9 @@
             fill="#1E969C"
           />
         </svg>
-        <span>TOP</span>
+        <img class="sidebtn__icon" src="../public/img/point.svg" alt="" />
         <img class="sidebtn__top" src="../public/img/top-eyes.svg" alt="" />
-      </div>
+      </a>
     </div>
 
     <script src="../public/js/jquery/jquery.min.js"></script>

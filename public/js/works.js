@@ -29,8 +29,17 @@ function isMobile() {
 
 function openDropdown($wrap) {
   var $other = $wrap.is($typeWrap) ? $industryWrap : $typeWrap;
-  $other.removeClass("open");
-  $wrap.addClass("open");
+  $other.removeClass("open").find(".works__filter-multi-btn").attr("aria-expanded", "false");
+  if ($other.is($typeWrap)) $typeRadios.attr("tabindex", "-1");
+
+  $wrap.addClass("open").find(".works__filter-multi-btn").attr("aria-expanded", "true");
+
+  if ($wrap.is($typeWrap)) {
+    $typeRadios.attr("tabindex", "0");
+    var $checked = $typeRadios.filter(":checked");
+    ($checked.length ? $checked : $typeRadios.first()).focus();
+  }
+
   if (isMobile()) {
     var btnBottom = $wrap.find(".works__filter-multi-btn")[0].getBoundingClientRect().bottom;
     $wrap.find(".works__filter-multi-dropdown").css("top", (btnBottom + 6) + "px");
@@ -38,8 +47,9 @@ function openDropdown($wrap) {
 }
 
 function closeAllDropdowns() {
-  $typeWrap.removeClass("open");
-  $industryWrap.removeClass("open");
+  $typeWrap.removeClass("open").find(".works__filter-multi-btn").attr("aria-expanded", "false");
+  $typeRadios.attr("tabindex", "-1");
+  $industryWrap.removeClass("open").find(".works__filter-multi-btn").attr("aria-expanded", "false");
   $overlay.removeClass("visible");
   $("body").removeClass("filter-open");
 }
@@ -58,6 +68,7 @@ $typeRadios.on("change", function () {
   $typeBtn.find(".works__filter-multi-text").text($(this).siblings("span").text());
   closeAllDropdowns();
   filterWorks();
+  $typeBtn.focus();
 });
 
 // ── Industry dropdown (multi-select / checkbox) ───────────────────────────
@@ -121,7 +132,7 @@ function updateIndustryLabel() {
   $industryBtn.find(".works__filter-multi-text").text(text);
 }
 
-// ── Close on overlay click / outside click ────────────────────────────────
+// ── Close on overlay click / outside click / Escape ──────────────────────
 $overlay.on("click", closeAllDropdowns);
 
 $(document).on("click", function (e) {
@@ -132,7 +143,27 @@ $(document).on("click", function (e) {
   }
 });
 
+$(document).on("keydown", function (e) {
+  if (e.key !== "Escape") return;
+  if ($typeWrap.hasClass("open")) {
+    closeAllDropdowns();
+    $typeBtn.focus();
+  } else if ($industryWrap.hasClass("open")) {
+    closeAllDropdowns();
+    $industryBtn.focus();
+  }
+});
+
 // ── Filter logic ──────────────────────────────────────────────────────────
+var $filterStatus = $("#filter-status");
+var isZH = document.documentElement.lang.startsWith("zh");
+
+function announceFilterResult(count) {
+  var msg = isZH ? "顯示 " + count + " 個結果" : "Showing " + count + " results";
+  $filterStatus.text("");
+  setTimeout(function () { $filterStatus.text(msg); }, 100);
+}
+
 function filterWorks() {
   var type = $typeRadios.filter(":checked").val() || "all";
   var selectedIndustries = $industryCheckboxes
@@ -145,11 +176,12 @@ function filterWorks() {
 
   if (selectedIndustries.length === 0) {
     $items.stop(true).fadeOut(150);
-    $empty.addClass("visible");
+    if ($empty.length) $empty.addClass("visible");
+    announceFilterResult(0);
     return;
   }
 
-  $empty.removeClass("visible");
+  if ($empty.length) $empty.removeClass("visible");
 
   $items.stop(true).fadeOut(150).promise().done(function () {
     var $target = $items;
@@ -160,10 +192,70 @@ function filterWorks() {
       return selectedIndustries.indexOf($(this).data("industry")) !== -1;
     });
     $target.fadeIn(200);
+    announceFilterResult($target.length);
   });
 }
 
+// ── Keyboard: Enter / Escape / Tab (with manual focus for radio group) ───
+$typeWrap.find(".works__filter-multi-dropdown").on("keydown", "input[type='radio']", function (e) {
+  var $radios = $typeWrap.find("input[type='radio']");
+  var idx = $radios.index(this);
+
+  if (e.key === "Enter") {
+    e.preventDefault();
+    $(this).prop("checked", true).trigger("change");
+    return;
+  }
+
+  if (e.key === "Escape") {
+    e.preventDefault();
+    closeAllDropdowns();
+    $typeBtn.focus();
+    return;
+  }
+
+  if (e.key === "Tab") {
+    if (!e.shiftKey) {
+      if (idx < $radios.length - 1) {
+        e.preventDefault();
+        $radios.eq(idx + 1).focus();
+      } else {
+        closeAllDropdowns(); // last → natural Tab moves to Industry btn
+      }
+    } else {
+      if (idx > 0) {
+        e.preventDefault();
+        $radios.eq(idx - 1).focus();
+      } else {
+        closeAllDropdowns(); // first → natural Shift+Tab moves to Type btn
+      }
+    }
+  }
+});
+
+$industryWrap.find(".works__filter-multi-dropdown").on("keydown", "input[type='checkbox']", function (e) {
+  if (e.key === "Enter") {
+    e.preventDefault();
+    $(this).prop("checked", !$(this).prop("checked")).trigger("change");
+    return;
+  }
+
+  if (e.key === "Escape") {
+    e.preventDefault();
+    closeAllDropdowns();
+    $industryBtn.focus();
+    return;
+  }
+
+  if (e.key !== "Tab") return;
+  var $inputs = $industryWrap.find("input");
+  var atEnd   = !e.shiftKey && $(this).is($inputs.last());
+  var atStart = e.shiftKey  && $(this).is($inputs.first());
+  if (atEnd || atStart) closeAllDropdowns();
+});
+
 // ── Init: check all industries on load ───────────────────────────────────
+$typeRadios.attr("tabindex", "-1");
 $industryCheckboxes.prop("checked", true);
 $selectAll.prop("checked", true);
-$selectAll.siblings("span").text("Clear All");
+$selectAll.siblings("span").text(isZH ? "取消全選" : "Clear All");
