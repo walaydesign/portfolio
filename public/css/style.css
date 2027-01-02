@@ -51,7 +51,7 @@ a {
 
 a:hover {
   text-decoration: none;
-  color: #ffad0d;
+  color: #A16B00;
 }
 
 ul {
@@ -527,7 +527,7 @@ button:focus-visible, a:focus-visible {
     visibility: visible;
   }
   .header__nav a:hover {
-    color: #ffad0d !important;
+    color: #A16B00 !important;
     font-weight: 700;
   }
   .header__nav a:hover::after {
@@ -987,6 +987,7 @@ button:focus-visible, a:focus-visible {
   border-radius: 50%;
   border: none;
   background-color: #efefef;
+  border: 1px solid #efefef;
   color: #5a5a5a;
   font-size: 0.8em;
   font-weight: 600;
@@ -1008,11 +1009,13 @@ button:focus-visible, a:focus-visible {
 .hero__stats-num.active {
   background-color: #A16B00;
   color: #fff;
+  border-color: #A16B00;
 }
 
 .hero__stats-num:hover:not(.active) {
-  background-color: #fff1d6;
-  color: #ea9a00;
+  background-color: #fff;
+  color: #A16B00;
+  border-color: #A16B00;
 }
 
 .hero__visual {
@@ -2964,7 +2967,7 @@ body.filter-open {
 }
 
 .service-works__btn:hover span {
-  color: #1e969c;
+  color: #004447;
 }
 
 @media screen and (max-width: 1199px) {
@@ -3785,7 +3788,7 @@ body.filter-open {
 
 @media screen and (min-width: 991px) {
   .contact button:hover {
-    background-color: #48b4b9;
+    background-color: #0d8288;
   }
   .contact button:hover span {
     color: #fff;
